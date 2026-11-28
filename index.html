@@ -1,0 +1,1205 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0F0E0D" />
+  <meta name="description" content="Artcoholic Tattoo Studio, Makati. Custom tattoo, aseptic body piercing, and Sariling Atin art gallery. Book your slot online." />
+  <title>Artcoholic Tattoo Studio | Makati Ink, Piercing &amp; Gallery</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230F0E0D'/%3E%3Cpath d='M16 4l4 8-1 14h-6l-1-14z' fill='none' stroke='%23ECE5D4' stroke-width='1.5'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: '#0F0E0D', ink2: '#1A1816', ink3: '#26231F',
+            bone: '#ECE5D4', bone2: '#E0D7C1',
+            flare: '#D5381F', flarelt: '#F0664B',
+            sage: '#3F8767', mute: '#A59D8D', mutedk: '#5C5648',
+          },
+          fontFamily: {
+            display: ['"Big Shoulders Display"', 'Impact', 'sans-serif'],
+            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            sans: ['"Hanken Grotesk"', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root { color-scheme: dark; }
+    html { scroll-padding-top: 5rem; }
+    body { background:#0F0E0D; color:#ECE5D4; font-family:'Hanken Grotesk',system-ui,sans-serif; overflow-x:hidden; -webkit-font-smoothing:antialiased; }
+    :focus-visible { outline:2px solid #F0664B; outline-offset:3px; }
+    .on-bone :focus-visible { outline-color:#D5381F; }
+
+    .skip-link { position:absolute; left:1rem; top:-4rem; z-index:100; background:#ECE5D4; color:#0F0E0D; padding:.6rem 1rem; font-family:'JetBrains Mono',monospace; font-size:.75rem; transition:top .2s; }
+    .skip-link:focus { top:1rem; }
+
+    .grain { position:fixed; inset:0; width:100%; height:100%; pointer-events:none; z-index:80; opacity:.06; mix-blend-mode:overlay; }
+
+    .hl { border-color: rgba(236,229,212,.14); }
+    .hl-bone { border-color: rgba(15,14,13,.18); }
+
+    .wordmark { font-family:'Big Shoulders Display',Impact,sans-serif; font-weight:900; font-size:min(19.5vw,17.5rem); line-height:.78; letter-spacing:-.015em; text-transform:uppercase; white-space:nowrap; }
+    .num-outline { font-family:'Big Shoulders Display',Impact,sans-serif; font-weight:900; color:transparent; -webkit-text-stroke:1.5px #0F0E0D; line-height:.8; }
+    .num-outline-lt { font-family:'Big Shoulders Display',Impact,sans-serif; font-weight:900; color:transparent; -webkit-text-stroke:1.5px rgba(236,229,212,.55); line-height:.8; }
+
+    .marquee { display:flex; width:max-content; animation: marquee 38s linear infinite; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+    .stamp-spin { animation: spin 40s linear infinite; transform-origin:center; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .reveal { opacity:0; transform: translateY(22px); transition: opacity .8s cubic-bezier(.2,.7,.2,1), transform .8s cubic-bezier(.2,.7,.2,1); }
+    .reveal.in { opacity:1; transform:none; }
+
+    .chip { border:1px solid rgba(236,229,212,.22); padding:.7rem 1rem; text-align:left; transition: background .15s, color .15s, border-color .15s; }
+    .chip:hover:not(:disabled) { border-color:#ECE5D4; }
+    .chip[aria-pressed="true"] { background:#ECE5D4; color:#0F0E0D; border-color:#ECE5D4; }
+    .chip[aria-pressed="true"] .chip-sub { color:#5C5648; }
+    .chip:disabled { opacity:.4; cursor:not-allowed; text-decoration:line-through; }
+
+    .fld { width:100%; background:transparent; border:0; border-bottom:1px solid rgba(236,229,212,.32); padding:.75rem 0; color:#ECE5D4; font-size:.98rem; border-radius:0; }
+    .fld::placeholder { color:rgba(165,157,141,.7); }
+    .fld:focus { outline:none; border-bottom-color:#F0664B; box-shadow:0 1px 0 0 #F0664B; }
+    select.fld option { background:#1A1816; color:#ECE5D4; }
+    .lbl { display:block; font-family:'JetBrains Mono',monospace; font-size:.68rem; letter-spacing:.2em; text-transform:uppercase; color:#F0664B; margin-bottom:.4rem; }
+    input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(.85); cursor:pointer; }
+
+    .ticket { background:#ECE5D4; color:#0F0E0D; position:relative; }
+    .ticket::before, .ticket::after { content:""; position:absolute; top:7.2rem; width:22px; height:22px; border-radius:50%; background:#0F0E0D; }
+    .ticket::before { left:-11px; } .ticket::after { right:-11px; }
+    .perf { border-top:2px dashed rgba(15,14,13,.3); }
+
+    .link-u { background-image:linear-gradient(currentColor,currentColor); background-size:100% 1px; background-position:0 100%; background-repeat:no-repeat; transition:background-size .3s; }
+    .link-u:hover { background-size:0 1px; background-position:100% 100%; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .marquee, .stamp-spin { animation:none !important; }
+      .reveal { opacity:1; transform:none; transition:none; }
+      html { scroll-behavior:auto !important; }
+    }
+    ::-webkit-scrollbar { width:8px; height:8px; } ::-webkit-scrollbar-track { background:#0F0E0D; } ::-webkit-scrollbar-thumb { background:#2C2723; } ::-webkit-scrollbar-thumb:hover { background:#D5381F; }
+  </style>
+</head>
+<body class="bg-ink text-bone selection:bg-flare selection:text-bone">
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <svg class="grain" aria-hidden="true"><filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/></filter><rect width="100%" height="100%" filter="url(#g)"/></svg>
+
+  <div class="fixed top-0 left-0 right-0 h-[3px] z-[70] pointer-events-none" aria-hidden="true"><div id="globalScrollBar" class="h-full bg-flare w-0"></div></div>
+  <div id="toastContainer" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-[90] flex flex-col gap-2 max-w-sm w-[calc(100vw-2.5rem)] pointer-events-none"></div>
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-ink/92 backdrop-blur border-b hl">
+    <div class="max-w-[88rem] mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#top" id="brandHomeLink" class="flex items-baseline gap-3">
+        <span class="font-display font-black text-2xl tracking-[.06em] leading-none">ARTCOHOLIC</span>
+        <span class="hidden sm:inline font-mono text-[10px] tracking-[.25em] text-mute">MAKATI · EST. STUDIO</span>
+      </a>
+      <nav id="publicNavLinks" aria-label="Primary" class="hidden md:flex items-center gap-9 text-sm">
+        <a href="#artists" class="link-u">Artists</a>
+        <a href="#experience" class="link-u">The Space</a>
+        <a href="#book" class="link-u">Book</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="adminToggleBtn" type="button" class="inline-flex items-center gap-2 px-3 py-2 border hl hover:border-bone text-[11px] font-mono uppercase tracking-wider">
+          <span class="w-1.5 h-1.5 rounded-full bg-flare"></span>
+          <span id="adminToggleText">Studio Admin</span>
+          <span id="navPendingBadge" class="hidden px-1.5 bg-flare text-bone text-[10px]">0</span>
+        </button>
+        <button id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer" class="md:hidden p-2.5 border hl">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M3.75 7.5h16.5M3.75 12h16.5m-16.5 4.5h16.5"/></svg>
+        </button>
+      </div>
+    </div>
+    <div id="mobileNavDrawer" class="hidden md:hidden border-t hl bg-ink2 px-4 py-3">
+      <nav class="flex flex-col text-base" aria-label="Mobile">
+        <a href="#artists" class="mobile-nav-link py-3 border-b hl">Resident Artists</a>
+        <a href="#experience" class="mobile-nav-link py-3 border-b hl">The Space</a>
+        <a href="#book" class="mobile-nav-link py-3">Book a Slot</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+  <div id="publicSiteView">
+
+    <!-- HERO -->
+    <section id="top" class="on-bone bg-bone text-ink relative overflow-hidden">
+      <div class="max-w-[88rem] mx-auto px-4 sm:px-8 pt-6 sm:pt-8">
+        <div class="flex items-center justify-between font-mono text-[10px] sm:text-[11px] uppercase tracking-[.22em] text-mutedk pb-4 border-b hl-bone">
+          <span>Tattoo · Piercing · Gallery</span>
+          <span class="hidden sm:inline">Makati City, Metro Manila</span>
+          <span>Vol. 2026</span>
+        </div>
+
+        <h1 class="mt-6 sm:mt-10 relative">
+          <span class="wordmark block" aria-label="Artcoholic">ARTCOHOLIC</span>
+          <span class="font-serif italic text-flare text-[clamp(1.6rem,5.2vw,4.4rem)] leading-none block mt-3 sm:mt-5 sm:ml-[8vw]">Tattoo &amp; Piercing Studio</span>
+        </h1>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 mt-10 sm:mt-14 pb-14 sm:pb-20 items-end">
+          <div class="lg:col-span-5 order-2 lg:order-1 space-y-8">
+            <p class="text-lg sm:text-xl leading-snug max-w-md">
+              Custom tattoo craft, aseptic body piercing, and original Filipino art under one roof in Makati. See healed results before you commit, then lock your slot without a single DM.
+            </p>
+            <div class="flex flex-wrap items-center gap-6">
+              <a href="#book" class="inline-flex items-center gap-3 bg-ink text-bone px-7 py-4 text-sm font-medium tracking-wide hover:bg-flare transition-colors">
+                Lock your appointment
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"/></svg>
+              </a>
+              <a href="#artists" class="link-u text-sm py-2">Meet the four residents</a>
+            </div>
+            <dl class="grid grid-cols-3 gap-4 pt-6 border-t hl-bone text-sm">
+              <div><dt class="font-mono text-[10px] uppercase tracking-[.18em] text-mutedk">Open</dt><dd class="mt-1 font-medium">Tue to Sun<br/>11 AM to 9 PM</dd></div>
+              <div><dt class="font-mono text-[10px] uppercase tracking-[.18em] text-mutedk">Clients</dt><dd class="mt-1 font-medium">Local, OFW &amp; international</dd></div>
+              <div><dt class="font-mono text-[10px] uppercase tracking-[.18em] text-mutedk">Booking</dt><dd class="mt-1 font-medium">Online deposit, no DM loop</dd></div>
+            </dl>
+          </div>
+
+          <!-- Flash sheet -->
+          <div class="lg:col-span-7 order-1 lg:order-2 relative">
+            <div class="relative border border-ink/80 bg-bone2 p-4 sm:p-6">
+              <div class="flex justify-between font-mono text-[10px] uppercase tracking-[.2em] text-mutedk">
+                <span>Flash sheet 01 · Dagger &amp; Bloom</span>
+                <span id="heroScrollPct" class="text-flare">Ink 00%</span>
+              </div>
+              <svg id="heroArtSvg" viewBox="0 0 520 420" class="w-full h-auto mt-2" role="img" aria-label="Line drawing of a dagger wrapped in botanical leaves under a sun ring">
+                <g id="heroOrbitGroup" transform="translate(260 190)">
+                  <circle r="168" fill="none" stroke="#0F0E0D" stroke-opacity=".22" stroke-dasharray="2 7"/>
+                  <circle r="120" fill="none" stroke="#D5381F" stroke-opacity=".7" stroke-width="1"/>
+                  <g stroke="#0F0E0D" stroke-opacity=".35" stroke-width="1">
+                    <path d="M0 -168v-14M0 168v14M-168 0h-14M168 0h14M119 -119l10 -10M-119 119l-10 10M119 119l10 10M-119 -119l-10 -10"/>
+                  </g>
+                </g>
+                <path class="ink" data-draw d="M260 28 L282 98 L276 262 L260 282 L244 262 L238 98 Z" fill="none" stroke="#0F0E0D" stroke-width="1.8" stroke-linejoin="round"/>
+                <path class="ink" data-draw d="M260 38 V270" fill="none" stroke="#0F0E0D" stroke-width="1"/>
+                <path class="ink" data-draw d="M196 282 Q260 258 324 282 Q260 296 196 282 Z" fill="none" stroke="#D5381F" stroke-width="1.8"/>
+                <path class="ink" data-draw d="M250 292 H270 V352 H250 Z M250 306 H270 M250 320 H270 M250 334 H270" fill="none" stroke="#0F0E0D" stroke-width="1.4"/>
+                <circle cx="260" cy="366" r="12" fill="none" stroke="#D5381F" stroke-width="1.8"/>
+                <path d="M260 388 C264 396 265 402 260 408 C255 402 256 396 260 388 Z" fill="#D5381F"/>
+                <path class="ink" data-draw d="M240 250 C190 236 136 196 112 130 C158 142 204 176 238 220" fill="none" stroke="#0F0E0D" stroke-width="1.4" stroke-linecap="round"/>
+                <path class="ink" data-draw d="M280 250 C330 236 384 196 408 130 C362 142 316 176 282 220" fill="none" stroke="#0F0E0D" stroke-width="1.4" stroke-linecap="round"/>
+                <path class="ink" data-draw d="M240 250 C214 214 176 188 150 156 M280 250 C306 214 344 188 370 156" fill="none" stroke="#D5381F" stroke-width="1" stroke-linecap="round"/>
+                <path class="ink" data-draw d="M222 160 Q260 128 298 160 Q260 192 222 160 Z" fill="none" stroke="#0F0E0D" stroke-width="1.3"/>
+                <circle cx="260" cy="160" r="11" fill="none" stroke="#D5381F" stroke-width="1.4"/><circle cx="260" cy="160" r="3" fill="#D5381F"/>
+                <g stroke="#0F0E0D" stroke-opacity=".5" stroke-width=".9"><path d="M14 18h12M20 12v12M494 18h12M500 12v12M14 402h12M20 396v12M494 402h12M500 396v12"/></g>
+              </svg>
+            </div>
+            <div class="absolute -bottom-9 -left-3 sm:-left-10 w-28 h-28 sm:w-36 sm:h-36 bg-ink text-bone rounded-full flex items-center justify-center" aria-hidden="true">
+              <svg viewBox="0 0 120 120" class="w-full h-full stamp-spin">
+                <defs><path id="circ" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs>
+                <text font-family="JetBrains Mono, monospace" font-size="9.4" letter-spacing="2.6" fill="#ECE5D4"><textPath href="#circ">INK · PIERCING · GALLERY · MAKATI · </textPath></text>
+              </svg>
+              <span class="absolute font-serif italic text-3xl text-flarelt">A</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Marquee -->
+      <div class="bg-ink text-bone border-y border-ink overflow-hidden py-4" aria-hidden="true">
+        <div class="marquee font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-[.04em]">
+          <span class="flex items-center gap-8 pr-8 shrink-0">Custom tattoo <i class="text-flarelt not-italic">✺</i> Fine line <i class="text-flarelt not-italic">✺</i> Realism <i class="text-flarelt not-italic">✺</i> Handpoke <i class="text-flarelt not-italic">✺</i> Titanium piercing <i class="text-flarelt not-italic">✺</i> Sariling Atin gallery <i class="text-flarelt not-italic">✺</i> Hospital-grade autoclave <i class="text-flarelt not-italic">✺</i></span>
+          <span class="flex items-center gap-8 pr-8 shrink-0">Custom tattoo <i class="text-flarelt not-italic">✺</i> Fine line <i class="text-flarelt not-italic">✺</i> Realism <i class="text-flarelt not-italic">✺</i> Handpoke <i class="text-flarelt not-italic">✺</i> Titanium piercing <i class="text-flarelt not-italic">✺</i> Sariling Atin gallery <i class="text-flarelt not-italic">✺</i> Hospital-grade autoclave <i class="text-flarelt not-italic">✺</i></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARTISTS -->
+    <section id="artists" class="bg-ink py-20 sm:py-28 border-b hl">
+      <div class="max-w-[88rem] mx-auto px-4 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12 items-end">
+          <div class="lg:col-span-8 reveal">
+            <p class="font-mono text-[11px] uppercase tracking-[.22em] text-flarelt mb-4">01 / The Roster</p>
+            <h2 class="font-display font-black uppercase text-[clamp(3rem,9vw,8rem)] leading-[.86]">Four hands.<br/><span class="font-serif italic font-normal normal-case text-flarelt">Four languages of ink.</span></h2>
+          </div>
+          <div class="lg:col-span-4 space-y-3 reveal">
+            <span class="font-mono text-[10px] uppercase tracking-[.2em] text-mute">Portfolio view</span>
+            <div id="skinStateToggle" class="inline-flex border hl w-full sm:w-auto" role="group" aria-label="Filter portfolio by healed or fresh">
+              <button type="button" data-skin="all" aria-pressed="true" class="skin-btn chip flex-1 sm:flex-none !py-2 font-mono text-xs uppercase tracking-wider">All</button>
+              <button type="button" data-skin="healed" aria-pressed="false" class="skin-btn chip flex-1 sm:flex-none !py-2 font-mono text-xs uppercase tracking-wider">Healed</button>
+              <button type="button" data-skin="fresh" aria-pressed="false" class="skin-btn chip flex-1 sm:flex-none !py-2 font-mono text-xs uppercase tracking-wider">Fresh</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="styleFilterBar" class="flex flex-wrap gap-2 mb-8" role="group" aria-label="Filter artists by style"></div>
+        <div id="artistsGrid" class="border-t hl"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE (WITH PHOTO PLACEHOLDERS + AUTOMATIC SVG FALLBACK) -->
+    <section id="experience" class="on-bone bg-bone text-ink py-20 sm:py-32 border-b hl-bone">
+      <div class="max-w-[88rem] mx-auto px-4 sm:px-8">
+        <div class="reveal max-w-4xl">
+          <p class="font-mono text-[11px] uppercase tracking-[.22em] text-flare mb-4">02 / The Space</p>
+          <h2 class="font-display font-black uppercase text-[clamp(3rem,9vw,8rem)] leading-[.86]">Built for long sessions<br/><span class="font-serif italic font-normal normal-case text-flare">and slow afternoons.</span></h2>
+        </div>
+
+        <div class="mt-16 sm:mt-24 space-y-14 sm:space-y-0">
+          <!-- 01 STUDIO -->
+          <article class="reveal grid grid-cols-12 gap-4 sm:gap-8 sm:py-14 border-t hl-bone items-start">
+            <div class="col-span-12 sm:col-span-2 num-outline text-[6rem] sm:text-[9.5rem]">01</div>
+            <div class="col-span-12 sm:col-span-6 space-y-4">
+              <p class="font-mono text-[11px] uppercase tracking-[.2em] text-flare">Studio</p>
+              <h3 class="font-serif text-4xl sm:text-5xl leading-[1.02]">Custom tattoo &amp; piercing</h3>
+              <p class="text-lg leading-snug text-ink/80 max-w-xl">Private bays, single-use cartridges, and designs drawn around your anatomy and how the piece will age. Every session starts with a drawing, not a template.</p>
+              <ul class="flex flex-wrap gap-x-6 gap-y-2 font-mono text-xs uppercase tracking-wider text-mutedk pt-2">
+                <li>Private work stations</li><li>·</li><li>Single-use cartridges</li><li>·</li><li>Implant-grade titanium</li>
+              </ul>
+            </div>
+            <div class="col-span-12 sm:col-span-4">
+              <div class="aspect-[4/3] border border-ink/70 bg-bone2 overflow-hidden relative flex items-center justify-center">
+                <img src="images/space-studio.jpg" alt="Artcoholic Makati tattoo bay" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" />
+                <div class="hidden p-4 text-center font-mono text-[11px] uppercase tracking-wider text-mutedk">
+                  Placeholder Photo<br/><span class="text-flare">images/space-studio.jpg</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02 GALLERY -->
+          <article class="reveal grid grid-cols-12 gap-4 sm:gap-8 sm:py-14 border-t hl-bone items-start">
+            <div class="col-span-12 sm:col-span-2 num-outline text-[6rem] sm:text-[9.5rem]">02</div>
+            <div class="col-span-12 sm:col-span-6 space-y-4">
+              <p class="font-mono text-[11px] uppercase tracking-[.2em] text-flare">Gallery</p>
+              <h3 class="font-serif text-4xl sm:text-5xl leading-[1.02]">Sariling Atin originals</h3>
+              <p class="text-lg leading-snug text-ink/80 max-w-xl">Original paintings on canvas and numbered collectible sculptures, hung where you wait. Look closely, ask about the artist, take a piece home.</p>
+              <ul class="flex flex-wrap gap-x-6 gap-y-2 font-mono text-xs uppercase tracking-wider text-mutedk pt-2">
+                <li>Original canvases</li><li>·</li><li>Numbered sculptures</li><li>·</li><li>View in person</li>
+              </ul>
+            </div>
+            <div class="col-span-12 sm:col-span-4">
+              <div class="aspect-[4/3] border border-ink/70 bg-bone2 overflow-hidden relative flex items-center justify-center">
+                <img src="images/space-gallery.jpg" alt="Sariling Atin paintings and collectible sculptures" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" />
+                <div class="hidden p-4 text-center font-mono text-[11px] uppercase tracking-wider text-mutedk">
+                  Placeholder Photo<br/><span class="text-flare">images/space-gallery.jpg</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03 CAFE -->
+          <article class="reveal grid grid-cols-12 gap-4 sm:gap-8 sm:py-14 border-t border-b hl-bone items-start">
+            <div class="col-span-12 sm:col-span-2 num-outline text-[6rem] sm:text-[9.5rem]">03</div>
+            <div class="col-span-12 sm:col-span-6 space-y-4">
+              <p class="font-mono text-[11px] uppercase tracking-[.2em] text-flare">Piercing &amp; Care</p>
+              <h3 class="font-serif text-4xl sm:text-5xl leading-[1.02]">Aseptic body piercing</h3>
+              <p class="text-lg leading-snug text-ink/80 max-w-xl">Precision ear curations, flat and helix piercings, and implant-grade titanium fittings in a calm, sterile setting with full aftercare guidance.</p>
+              <ul class="flex flex-wrap gap-x-6 gap-y-2 font-mono text-xs uppercase tracking-wider text-mutedk pt-2">
+                <li>Implant-grade titanium</li><li>·</li><li>Curated ear styling</li><li>·</li><li>Guided aftercare</li>
+              </ul>
+            </div>
+            <div class="col-span-12 sm:col-span-4">
+              <div class="aspect-[4/3] border border-ink/70 bg-bone2 overflow-hidden relative flex items-center justify-center">
+                <img src="images/space-piercing.jpg" alt="Artcoholic aseptic body piercing station" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" />
+                <div class="hidden p-4 text-center font-mono text-[11px] uppercase tracking-wider text-mutedk">
+                  Placeholder Photo<br/><span class="text-flare">images/space-piercing.jpg</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section id="book" class="bg-ink py-20 sm:py-28 border-b hl">
+      <div class="max-w-[88rem] mx-auto px-4 sm:px-8">
+        <div class="reveal mb-12 max-w-4xl">
+          <p class="font-mono text-[11px] uppercase tracking-[.22em] text-flarelt mb-4">03 / Direct Booking</p>
+          <h2 class="font-display font-black uppercase text-[clamp(3rem,9vw,8rem)] leading-[.86]">Lock your <span class="font-serif italic font-normal normal-case text-flarelt">slot.</span></h2>
+          <p class="text-mute mt-5 max-w-xl text-lg leading-snug">Four steps: pick your artist, share your design, choose a Manila-time slot, pay the deposit. The studio verifies your receipt and confirms.</p>
+        </div>
+
+        <div id="bookingStepper" class="grid grid-cols-4 border-y hl mb-10" aria-label="Booking progress">
+          <button type="button" data-step-nav="1" class="step-pill text-left py-4 pr-2 border-t-2 border-bone"><span class="font-mono text-[10px] tracking-[.2em] block">01</span><span class="text-xs sm:text-sm font-medium block mt-1">Artist</span></button>
+          <button type="button" data-step-nav="2" class="step-pill text-left py-4 pr-2 border-t-2 border-transparent text-mute"><span class="font-mono text-[10px] tracking-[.2em] block">02</span><span class="text-xs sm:text-sm font-medium block mt-1">Design</span></button>
+          <button type="button" data-step-nav="3" class="step-pill text-left py-4 pr-2 border-t-2 border-transparent text-mute"><span class="font-mono text-[10px] tracking-[.2em] block">03</span><span class="text-xs sm:text-sm font-medium block mt-1">Date</span></button>
+          <button type="button" data-step-nav="4" class="step-pill text-left py-4 pr-2 border-t-2 border-transparent text-mute"><span class="font-mono text-[10px] tracking-[.2em] block">04</span><span class="text-xs sm:text-sm font-medium block mt-1">Deposit</span></button>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14">
+          <div class="lg:col-span-8">
+            <div id="bookingFormContainer">
+              <div id="bookingErrorBanner" class="hidden mb-6 p-4 border border-flare bg-flare/15 text-sm flex gap-3" role="alert" tabindex="-1">
+                <span class="font-mono text-flarelt">!</span><span id="bookingErrorText"></span>
+              </div>
+
+              <form id="bookingForm" novalidate>
+                <div data-step-panel="1" class="step-panel space-y-10">
+                  <fieldset><legend class="lbl">1. Artist *</legend><div id="artistSelectGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div></fieldset>
+                  <fieldset><legend class="lbl">2. Service *</legend><div id="serviceGrid" class="grid grid-cols-1 sm:grid-cols-3 gap-3"></div></fieldset>
+                </div>
+
+                <div data-step-panel="2" class="step-panel hidden space-y-9">
+                  <fieldset><legend class="lbl">1. Body placement *</legend><div id="placementGrid" class="flex flex-wrap gap-2"></div></fieldset>
+                  <div><label for="approxSizeSelect" class="lbl">2. Approximate size *</label>
+                    <select id="approxSizeSelect" class="fld">
+                      <option value="">Select size</option>
+                      <option>Micro (5x5 cm)</option><option>Small (8x10 cm)</option><option>Medium (15x20 cm)</option>
+                      <option>Large (Half Sleeve / Panel)</option><option>Full Sleeve / Backpiece (Multi-Session)</option><option>Body Piercing Placement</option>
+                    </select></div>
+                  <div><label for="designBriefInput" class="lbl">3. Design brief *</label>
+                    <textarea id="designBriefInput" rows="4" maxlength="1200" placeholder="Concept, subject, black and grey vs fine line, cover-up details..." class="fld"></textarea>
+                    <p class="font-mono text-[10px] text-mute mt-1"><span id="briefCount">0</span>/1200</p></div>
+                  <div>
+                    <div class="flex justify-between items-baseline"><label for="pegFileInput" class="lbl">4. Reference photos (max 4)</label><span class="font-mono text-[10px] text-mute">Auto-compressed</span></div>
+                    <label for="pegFileInput" class="flex flex-col items-center justify-center p-8 border border-dashed border-bone/40 hover:border-flarelt cursor-pointer text-center transition-colors">
+                      <span class="font-serif italic text-2xl">Drop in your pegs</span>
+                      <span class="text-xs text-mute mt-1">Placement photos, inspiration, or the tattoo you want covered</span>
+                      <input id="pegFileInput" type="file" accept="image/*" multiple class="sr-only" />
+                    </label>
+                    <div id="pegPreviewGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-4"></div>
+                  </div>
+                </div>
+
+                <div data-step-panel="3" class="step-panel hidden space-y-9">
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                      <label for="preferredDateInput" class="lbl">1. Date (Manila) *</label>
+                      <input id="preferredDateInput" type="date" class="fld" />
+                      <div id="blockedDateWarning" class="hidden mt-3 p-3 border border-flare bg-flare/15 text-xs" role="alert"><span id="blockedDateWarningText"></span></div>
+                      <div id="artistBlockedListHint" class="mt-3 text-xs text-mute"></div>
+                    </div>
+                    <fieldset><legend class="lbl">2. Time slot (PHT) *</legend><div id="timeSlotGrid" class="grid gap-2"></div></fieldset>
+                  </div>
+                  <fieldset class="pt-6 border-t hl"><legend class="lbl">3. Where are you based? *</legend>
+                    <div id="locGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+                    <div id="ofwTimezoneNote" class="hidden mt-3 p-3 border border-bone/30 text-xs leading-relaxed text-mute">All slots are Philippine Standard Time (UTC+8). Flying in? Put your arrival and departure dates in your brief so the studio can prioritise you.</div>
+                  </fieldset>
+                  <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <div><label for="clientNameInput" class="lbl">Full name *</label><input id="clientNameInput" type="text" autocomplete="name" maxlength="80" class="fld" /></div>
+                    <div><label for="clientEmailInput" class="lbl">Email *</label><input id="clientEmailInput" type="email" autocomplete="email" maxlength="120" class="fld" /></div>
+                    <div><label for="clientPhoneInput" class="lbl">Mobile / WhatsApp / Viber *</label><input id="clientPhoneInput" type="tel" autocomplete="tel" maxlength="24" placeholder="+63 ..." class="fld" /></div>
+                  </div>
+                </div>
+
+                <div data-step-panel="4" class="step-panel hidden space-y-9">
+                  <div class="p-5 border border-bone/25 space-y-2">
+                    <div class="flex flex-wrap items-center justify-between gap-2"><span class="lbl !mb-0">Deposit policy</span><span class="font-mono text-sm px-2.5 py-1 bg-bone text-ink">₱2,000</span></div>
+                    <p class="text-sm text-mute leading-relaxed">A ₱2,000 deposit locks your artist and slot and is deducted from your final session total. Deposits are non-refundable and allow one reschedule with at least 48 hours notice.</p>
+                  </div>
+                  <fieldset><legend class="lbl">1. Payment channel</legend>
+                    <div id="paymentTabs" class="flex flex-wrap gap-2 mb-4"></div>
+                    <div id="paymentDetailsCard" class="p-5 border hl flex flex-col sm:flex-row sm:items-center justify-between gap-4"></div>
+                  </fieldset>
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div><label for="depositRefInput" class="lbl">2. Reference number *</label>
+                      <input id="depositRefInput" type="text" maxlength="60" placeholder="GCash ref / Wise transfer ID" class="fld font-mono" />
+                      <p class="text-xs text-mute mt-2">Found on your transfer receipt.</p></div>
+                    <div><div class="flex justify-between items-baseline"><label for="receiptFileInput" class="lbl">3. Receipt screenshot *</label><span class="font-mono text-[10px] text-mute">Auto-compressed</span></div>
+                      <label for="receiptFileInput" class="flex items-center justify-center p-4 border border-dashed border-bone/40 hover:border-flarelt cursor-pointer text-sm transition-colors">Upload deposit screenshot
+                        <input id="receiptFileInput" type="file" accept="image/*" class="sr-only" /></label>
+                      <div id="receiptPreviewBox" class="mt-3"></div></div>
+                  </div>
+                </div>
+
+                <div class="mt-10 pt-6 border-t hl flex items-center justify-between gap-4">
+                  <button id="prevStepBtn" type="button" class="hidden px-6 py-3.5 border hl hover:border-bone text-sm">Back</button>
+                  <div class="flex-1"></div>
+                  <button id="nextStepBtn" type="button" class="px-8 py-3.5 bg-bone text-ink hover:bg-flarelt text-sm font-medium tracking-wide transition-colors">Continue</button>
+                  <button id="submitBookingBtn" type="submit" class="hidden px-8 py-3.5 bg-flare hover:bg-flarelt text-bone text-sm font-medium tracking-wide transition-colors">Submit &amp; lock appointment</button>
+                </div>
+              </form>
+            </div>
+
+            <div id="bookingConfirmationCard" class="hidden border border-sage p-6 sm:p-10 space-y-6" tabindex="-1">
+              <div class="flex flex-wrap items-start justify-between gap-4 pb-6 border-b hl">
+                <div>
+                  <span class="font-mono text-xs uppercase tracking-[.2em] text-sage">● Deposit submitted · pending verification</span>
+                  <h3 class="font-serif text-4xl sm:text-5xl mt-3">Your slot request is logged.</h3>
+                </div>
+                <div class="px-4 py-2.5 bg-bone text-ink text-right"><span class="block font-mono text-[10px] uppercase tracking-widest text-mutedk">Reference</span><span id="confirmBookingId" class="font-mono text-lg font-medium"></span></div>
+              </div>
+              <div id="confirmDetailsGrid" class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm"></div>
+              <div class="flex flex-wrap gap-3 pt-2">
+                <button id="bookAnotherBtn" type="button" class="px-5 py-2.5 border hl hover:border-bone text-sm">Submit another request</button>
+                <button id="openInAdminBtn" type="button" class="px-5 py-2.5 border border-flarelt text-flarelt hover:bg-flare hover:text-bone text-sm font-mono">Inspect in Studio Admin</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="lg:col-span-4" aria-label="Booking summary">
+            <div class="ticket lg:sticky lg:top-24">
+              <div class="p-6 pb-8">
+                <div class="flex justify-between font-mono text-[10px] uppercase tracking-[.2em] text-mutedk"><span>Admit one chair</span><span>№ <span id="ticketNo">----</span></span></div>
+                <p class="font-display font-black uppercase text-4xl mt-3 leading-none">Artcoholic</p>
+                <p class="font-serif italic text-flare text-xl">Session pass</p>
+              </div>
+              <div class="perf"></div>
+              <dl id="ticketBody" class="p-6 space-y-3 text-sm"></dl>
+              <div class="perf"></div>
+              <div class="p-6 flex justify-between items-baseline"><span class="font-mono text-[10px] uppercase tracking-[.2em] text-mutedk">Deposit due</span><span class="font-display font-black text-3xl">₱2,000</span></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-ink overflow-hidden">
+      <div class="max-w-[88rem] mx-auto px-4 sm:px-8 pt-14">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b hl text-sm text-mute">
+          <div class="md:col-span-5 max-w-sm leading-relaxed">Artcoholic Tattoo Studio. Unit 205, Entrance B, Bormaheco Condominium, Zapote St cor. Metropolitan Ave, Brgy. Sta. Cruz, Makati City.</div>
+          <div class="md:col-span-4 space-y-1"><p class="font-mono text-[11px] uppercase tracking-[.2em] text-flarelt mb-2">Hours &amp; Contact</p><p class="text-bone">Tuesday to Sunday · 11 AM to 9 PM PHT</p><p>+63 915 179 2900</p><p>artcoholic.artstudio@gmail.com</p></div>
+          <div class="md:col-span-3 space-y-1"><p class="font-mono text-[11px] uppercase tracking-[.2em] text-flarelt mb-2">Go to</p><a class="block link-u w-fit" href="#artists">Artists</a><a class="block link-u w-fit" href="#experience">The Space</a><a class="block link-u w-fit" href="#book">Book</a></div>
+        </div>
+        <p class="py-6 text-xs text-mute max-w-3xl leading-relaxed">© 2026 Artcoholic Tattoo Studio. Design preview: bookings, blocked dates and the admin passcode live in this browser only (localStorage) and are not secure. Payment accounts shown are samples. A production build needs a real backend for auth, storage and receipt verification.</p>
+      </div>
+      <div class="wordmark text-bone/[.07] select-none text-center -mb-[2.2vw] pointer-events-none" aria-hidden="true">ARTCOHOLIC</div>
+    </footer>
+  </div>
+
+  <!-- ADMIN -->
+  <section id="adminDashboardView" class="hidden min-h-[calc(100vh-4rem)] bg-ink py-10 sm:py-14">
+    <div class="max-w-[88rem] mx-auto px-4 sm:px-8">
+      <div id="adminLoginGate" class="max-w-md mx-auto my-8 sm:my-16 border hl bg-ink2 p-6 sm:p-8 space-y-6">
+        <div class="space-y-2">
+          <span class="font-mono text-[11px] uppercase tracking-[.2em] text-flarelt">Internal portal</span>
+          <h1 class="font-serif text-4xl">Studio sign in</h1>
+          <p class="text-xs text-mute leading-relaxed">Preview mode: the demo passcode is <span class="font-mono text-bone">ARTCOHOLIC2026</span>. A production build uses hashed credentials and server sessions.</p>
+        </div>
+        <form id="adminLoginForm" class="space-y-5">
+          <div><label for="adminPasscodeInput" class="lbl">Passcode</label><input id="adminPasscodeInput" type="password" autocomplete="off" class="fld font-mono" /></div>
+          <div id="adminLoginError" class="hidden text-xs text-flarelt font-mono" role="alert"></div>
+          <button type="submit" class="w-full py-3.5 bg-bone text-ink hover:bg-flarelt text-sm font-medium transition-colors">Enter portal</button>
+        </form>
+      </div>
+
+      <div id="adminWorkspace" class="hidden space-y-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b hl">
+          <div><span class="font-mono text-[11px] uppercase tracking-[.2em] text-flarelt">Operations desk</span><h1 class="font-display font-black uppercase text-5xl sm:text-6xl mt-1 leading-none">Studio admin</h1></div>
+          <div class="flex gap-3">
+            <button id="adminBackToSiteBtn" type="button" class="px-4 py-2 border hl hover:border-bone text-xs font-mono uppercase tracking-wider">Public site</button>
+            <button id="adminSignOutBtn" type="button" class="px-4 py-2 border border-flare/60 hover:bg-flare/20 text-xs font-mono uppercase tracking-wider text-flarelt">Sign out</button>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="p-5 border hl bg-ink2"><span class="font-mono text-[11px] uppercase tracking-widest text-mute">Pending review</span><p id="statPendingCount" class="font-display font-black text-6xl text-flarelt leading-none mt-2">0</p></div>
+          <div class="p-5 border hl bg-ink2"><span class="font-mono text-[11px] uppercase tracking-widest text-mute">Confirmed</span><p id="statConfirmedCount" class="font-display font-black text-6xl text-sage leading-none mt-2" style="color:#5DB28F">0</p></div>
+          <div class="p-5 border hl bg-ink2"><span class="font-mono text-[11px] uppercase tracking-widest text-mute">Blocked dates</span><p id="statBlockedCount" class="font-display font-black text-6xl leading-none mt-2">0</p></div>
+        </div>
+        <div class="flex gap-2 border-b hl pb-4" role="group" aria-label="Admin sections">
+          <button type="button" data-admin-tab="requests" aria-pressed="true" class="admin-tab chip font-mono text-xs uppercase tracking-wider">Incoming requests</button>
+          <button type="button" data-admin-tab="blocked" aria-pressed="false" class="admin-tab chip font-mono text-xs uppercase tracking-wider">Blocked dates</button>
+        </div>
+
+        <div id="adminTabRequests" class="space-y-5">
+          <div class="flex flex-wrap gap-2" id="adminStatusFilterBar" role="group" aria-label="Filter by status"></div>
+          <div class="border hl bg-ink2 overflow-x-auto">
+            <table class="w-full text-left border-collapse min-w-[760px]">
+              <caption class="sr-only">Booking requests</caption>
+              <thead><tr class="border-b hl font-mono text-[10px] uppercase tracking-widest text-mute">
+                <th scope="col" class="py-3.5 px-4">Ref</th><th scope="col" class="py-3.5 px-4">Client</th><th scope="col" class="py-3.5 px-4">Artist &amp; service</th><th scope="col" class="py-3.5 px-4">Slot (PHT)</th><th scope="col" class="py-3.5 px-4">Deposit</th><th scope="col" class="py-3.5 px-4">Status</th><th scope="col" class="py-3.5 px-4 text-right">Action</th></tr></thead>
+              <tbody id="adminRequestsTableBody" class="divide-y divide-bone/10 text-sm"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="adminTabBlocked" class="hidden grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-5 border hl bg-ink2 p-6 space-y-5 h-fit">
+            <div><h2 class="font-serif text-3xl">Block a date</h2><p class="text-xs text-mute mt-1">Takes effect on the public form immediately.</p></div>
+            <form id="blockDateForm" class="space-y-5">
+              <div><label for="blockArtistSelect" class="lbl">Artist / scope</label><select id="blockArtistSelect" class="fld"></select></div>
+              <div><label for="blockDateInput" class="lbl">Date</label><input id="blockDateInput" type="date" required class="fld" /></div>
+              <div><label for="blockReasonInput" class="lbl">Reason / guest spot</label><input id="blockReasonInput" type="text" required maxlength="100" placeholder="e.g. Tokyo guest spot" class="fld" /></div>
+              <button type="submit" class="w-full py-3.5 bg-flare hover:bg-flarelt text-bone text-sm font-medium transition-colors">Block date</button>
+            </form>
+          </div>
+          <div class="lg:col-span-7 border hl bg-ink2 p-6 space-y-4"><h2 class="font-serif text-3xl">Active blocks</h2><div id="blockedDatesList" class="space-y-3"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- DRAWER -->
+  <div id="inspectionDrawerBackdrop" class="hidden fixed inset-0 z-[75] bg-ink/80 backdrop-blur-sm flex justify-end" role="dialog" aria-modal="true" aria-labelledby="drawerTitle">
+    <div id="drawerPanel" class="w-full max-w-xl bg-ink2 border-l hl h-full overflow-y-auto p-6 sm:p-8 flex flex-col gap-6">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b hl">
+        <div><span id="drawerBookingId" class="font-mono text-xs text-flarelt uppercase tracking-widest"></span><h2 id="drawerTitle" class="font-serif text-4xl mt-1"></h2></div>
+        <button id="closeDrawerBtn" type="button" aria-label="Close" class="p-2 border hl hover:border-bone"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/></svg></button>
+      </div>
+      <div id="drawerContent" class="space-y-6 text-sm"></div>
+    </div>
+  </div>
+
+  <!-- LIGHTBOX -->
+  <div id="lightboxModal" class="hidden fixed inset-0 z-[85] bg-ink/92 backdrop-blur p-4 sm:p-8 flex items-center justify-center" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="relative max-w-3xl w-full border hl bg-ink2 p-4 sm:p-6 space-y-4">
+      <div class="flex items-center justify-between gap-4">
+        <div><p id="lightboxMeta" class="font-mono text-[11px] uppercase tracking-widest text-flarelt"></p><h3 id="lightboxTitle" class="font-serif text-3xl"></h3></div>
+        <button id="closeLightboxBtn" type="button" aria-label="Close preview" class="p-2 border hl hover:border-bone"><svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 18L18 6M6 6l12 12"/></svg></button>
+      </div>
+      <div id="lightboxBody" class="border hl bg-ink flex items-center justify-center overflow-hidden max-h-[70vh] min-h-[260px]"></div>
+    </div>
+  </div>
+
+  <script>
+  (function () {
+    'use strict';
+
+    const TZ = 'Asia/Manila';
+    const CONFIG = {
+      closedDays: [],
+      maxFileBytes: 8 * 1024 * 1024,
+      maxPegs: 4,
+      adminPass: 'ARTCOHOLIC2026',
+    };
+    const SLOTS = ['11:00 AM PHT', '2:00 PM PHT', '5:00 PM PHT'];
+    const SERVICES = [
+      { v: 'Custom Tattoo', d: 'Original piece drawn for your placement' },
+      { v: 'Cover-up / Rework', d: 'Refresh or cover an existing tattoo' },
+      { v: 'Body Piercing', d: 'Aseptic piercing with Dudayism' },
+    ];
+    const LOCATIONS = [
+      { v: 'Local (Philippines)', d: 'Metro Manila or domestic travel' },
+      { v: 'Overseas / OFW', d: 'Flying into Manila · Wise & PayPal ready' },
+    ];
+    const PLACEMENTS = ['Forearm', 'Upper Arm', 'Back', 'Chest', 'Ribs', 'Leg', 'Hand / Neck', 'Piercing'];
+    const STYLE_FILTERS = ['All', 'Realism', 'Black & Grey', 'Fine Line', 'Handpoke', 'Blackwork', 'Piercing'];
+    const STATUSES = ['All', 'Pending', 'Confirmed', 'Rescheduled', 'Declined'];
+
+    const PAYMENT_CHANNELS = [
+      { id: 'GCash', label: 'GCash', accountName: 'Studio account name (Demo)', accountValue: '0917 000 0000', note: 'Local instant transfer. Keep the screenshot with the reference number.' },
+      { id: 'BPI', label: 'BPI', accountName: 'Studio account name (Demo)', accountValue: '0000-0000-00', note: 'InstaPay or PESONet accepted.' },
+      { id: 'BDO', label: 'BDO', accountName: 'Studio account name (Demo)', accountValue: '0000-0000-0000', note: 'Include your surname in the transfer remarks.' },
+      { id: 'Wise', label: 'Wise', accountName: 'Studio account name (Demo)', accountValue: 'payments@example.com', note: 'Best for overseas clients. Send the exact PHP 2,000 net amount.' },
+      { id: 'PayPal', label: 'PayPal', accountName: 'Studio account name (Demo)', accountValue: 'paypal.me/example', note: 'Send the equivalent of PHP 2,000.' },
+    ];
+
+    const ARTISTS = [
+      {
+        id: 'mico', name: 'Sir Mico Geologo', short: 'Sir Mico', role: 'Founder & Master Artist',
+        portrait: 'images/mico-portrait.jpg',
+        tags: ['Realism', 'Black & Grey'],
+        accolade: 'International convention awardee · Studio founder',
+        bio: 'High-depth black and grey realism, sculptural portraits and large anatomical compositions built to age cleanly over decades.',
+        works: [
+          { title: 'Sculptural bust sleeve study', state: 'healed', badge: 'HEALED · 8 MOS', img: 'images/mico-work-1.jpg', seed: 0 },
+          { title: 'Monochrome realism forearm', state: 'fresh', badge: 'FRESH', img: 'images/mico-work-2.jpg', seed: 1 },
+          { title: 'Classical portrait back panel', state: 'healed', badge: 'HEALED · 1 YR', img: 'images/mico-work-3.jpg', seed: 3 }
+        ]
+      },
+      {
+        id: 'jaz', name: 'Jaz', short: 'Jaz', role: 'Resident Artist',
+        portrait: 'images/jaz-portrait.jpg',
+        tags: ['Fine Line', 'Black & Grey'],
+        accolade: 'Single-needle botanical & micro-realism',
+        bio: 'Precise fine-line work balancing negative space with soft grey wash. Botanicals, heirloom portraits and understated placements.',
+        works: [
+          { title: 'Fine-line sampaguita stem', state: 'healed', badge: 'HEALED · 6 MOS', img: 'images/jaz-work-1.jpg', seed: 2 },
+          { title: 'Micro-realism rib script', state: 'fresh', badge: 'FRESH', img: 'images/jaz-work-2.jpg', seed: 0 },
+          { title: 'Delicate anatomical moth', state: 'healed', badge: 'HEALED · 5 MOS', img: 'images/jaz-work-3.jpg', seed: 3 }
+        ]
+      },
+      {
+        id: 'bob', name: 'Bob', short: 'Bob', role: 'Resident Artist',
+        portrait: 'images/bob-portrait.jpg',
+        tags: ['Blackwork', 'Realism'],
+        accolade: 'High-contrast dark illustrative & structural blackwork',
+        bio: 'Saturated blacks with atmospheric realism. Dark folklore, architectural geometry and decisive cover-up compositions.',
+        works: [
+          { title: 'Obsidian ornamental forearm', state: 'healed', badge: 'HEALED · 7 MOS', img: 'images/bob-work-1.jpg', seed: 1 },
+          { title: 'Dark illustrative raven', state: 'fresh', badge: 'FRESH', img: 'images/bob-work-2.jpg', seed: 2 },
+          { title: 'Geometric blackwork cuff', state: 'healed', badge: 'HEALED · 10 MOS', img: 'images/bob-work-3.jpg', seed: 0 }
+        ]
+      },
+      {
+        id: 'dudayism', name: 'Dudayism', short: 'Dudayism', role: 'Resident Artist',
+        portrait: 'images/dudayism-portrait.jpg',
+        tags: ['Handpoke', 'Piercing', 'Blackwork'],
+        accolade: 'Handpoke & aseptic body piercing',
+        bio: 'Machine-free handpoke and implant-grade titanium piercing. Calm pacing, precise placement, smooth healing.',
+        works: [
+          { title: 'Handpoke stippled talisman', state: 'healed', badge: 'HEALED · 6 MOS', img: 'images/dudayism-work-1.jpg', seed: 3 },
+          { title: 'Curated ear titanium stack', state: 'fresh', badge: 'FRESH', img: 'images/dudayism-work-2.jpg', seed: 2 },
+          { title: 'Organic dotwork collar', state: 'healed', badge: 'HEALED · 9 MOS', img: 'images/dudayism-work-3.jpg', seed: 1 }
+        ]
+      }
+    ];
+
+    const $ = (id) => document.getElementById(id);
+    const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const safeImg = (u) => (typeof u === 'string' && /^data:image\/(jpeg|png|webp|gif);base64,[A-Za-z0-9+/=]+$/.test(u)) ? u : '';
+
+    function manilaDate(offsetDays) {
+      const t = Date.now() + (offsetDays || 0) * 864e5;
+      return new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(t);
+    }
+    function weekday(dateStr) {
+      const [y, m, d] = dateStr.split('-').map(Number);
+      return new Date(Date.UTC(y, m - 1, d)).getUTCDay();
+    }
+    function prettyDate(dateStr) {
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(dateStr || '')) return dateStr || '';
+      const [y, m, d] = dateStr.split('-').map(Number);
+      return new Intl.DateTimeFormat('en-PH', { timeZone: 'UTC', weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }).format(new Date(Date.UTC(y, m - 1, d)));
+    }
+
+    function createWorkPlateSvg(seed, accent) {
+      const a = accent || '#D5381F';
+      const plates = [
+        `<circle cx="100" cy="100" r="62" fill="none" stroke="${a}" stroke-opacity=".7"/><path d="M100 28C126 70 126 130 100 172C74 130 74 70 100 28Z" fill="none" stroke="#0F0E0D" stroke-width="1.3"/><circle cx="100" cy="100" r="14" fill="none" stroke="#0F0E0D"/>`,
+        `<path d="M36 164L100 36L164 164Z" fill="none" stroke="#0F0E0D" stroke-width="1.3"/><circle cx="100" cy="112" r="28" fill="none" stroke="${a}" stroke-width="1.2"/><line x1="100" y1="20" x2="100" y2="180" stroke="#0F0E0D" stroke-opacity=".25"/>`,
+        `<rect x="44" y="44" width="112" height="112" transform="rotate(45 100 100)" fill="none" stroke="${a}" stroke-width="1.2"/><circle cx="100" cy="100" r="36" fill="none" stroke="#0F0E0D" stroke-width="1.3"/><circle cx="100" cy="100" r="4" fill="${a}"/>`,
+        `<path d="M40 100Q100 40 160 100Q100 160 40 100Z" fill="none" stroke="#0F0E0D" stroke-width="1.3"/><circle cx="100" cy="100" r="20" fill="none" stroke="${a}" stroke-width="1.3"/><line x1="25" y1="100" x2="175" y2="100" stroke="#0F0E0D" stroke-opacity=".25"/>`,
+      ];
+      return `<svg viewBox="0 0 200 200" class="w-full h-full" role="img" aria-label="Placeholder artwork"><rect width="200" height="200" fill="#ECE5D4"/>${plates[seed % plates.length]}</svg>`;
+    }
+    function portraitSvg(i) {
+      const shapes = [
+        `<circle cx="110" cy="108" r="64" fill="none" stroke="#D5381F" stroke-opacity=".6"/><ellipse cx="110" cy="102" rx="30" ry="38" fill="none" stroke="#0F0E0D" stroke-width="1.4"/>`,
+        `<path d="M110 36L176 130L110 224L44 130Z" fill="none" stroke="#D5381F" stroke-opacity=".6"/><ellipse cx="110" cy="104" rx="28" ry="36" fill="none" stroke="#0F0E0D" stroke-width="1.4"/>`,
+        `<rect x="34" y="34" width="152" height="192" fill="none" stroke="#D5381F" stroke-opacity=".6"/><polygon points="110,64 140,104 110,144 80,104" fill="none" stroke="#0F0E0D" stroke-width="1.4"/>`,
+        `<circle cx="110" cy="120" r="76" fill="none" stroke="#0F0E0D" stroke-opacity=".25" stroke-dasharray="3 5"/><circle cx="110" cy="100" r="30" fill="none" stroke="#0F0E0D" stroke-width="1.4"/><circle cx="110" cy="100" r="3" fill="#D5381F"/>`,
+      ];
+      return `<svg viewBox="0 0 220 260" class="w-full h-full" role="img" aria-label="Placeholder portrait"><rect width="220" height="260" fill="#E0D7C1"/>${shapes[i % 4]}<path d="M58 240C66 180 88 158 110 158C132 158 154 180 162 240" fill="none" stroke="#0F0E0D" stroke-width="1.4"/></svg>`;
+    }
+
+    const KEYS = { bookings: 'artcoholic_bookings_v2', blocked: 'artcoholic_blocked_v2' };
+    const DEFAULT_BLOCKED = [
+      { id: 'blk-1', artist: 'Sir Mico Geologo', date: manilaDate(5), reason: 'Tokyo guest spot' },
+      { id: 'blk-2', artist: 'Whole Studio', date: manilaDate(9), reason: 'Deep clean & gallery reset' },
+    ];
+    const DEFAULT_BOOKINGS = [
+      { id: 'ART-2026-4108', createdAt: '2026-11-26 14:20 PHT', artist: 'Sir Mico Geologo', service: 'Custom Tattoo', placement: 'Forearm', size: 'Medium (15x20 cm)', brief: 'Black and grey sculptural guardian statue wrapping the outer forearm. Flying in from Singapore for 10 days.', date: manilaDate(7), timeSlot: '2:00 PM PHT', clientLocation: 'Overseas / OFW', clientName: 'Rafael Mendoza', clientEmail: 'rafael@example.com', clientPhone: '+65 9124 8820', paymentChannel: 'Wise', depositRef: 'WISE-99284710', pegs: [{ name: 'sculpture-peg-01', svg: createWorkPlateSvg(0) }], receipt: { name: 'wise-receipt', svg: createWorkPlateSvg(2, '#3F8767') }, status: 'Pending', studioNote: 'Verify Wise PHP 2,000 net credit before locking.' },
+      { id: 'ART-2026-4092', createdAt: '2026-11-25 18:05 PHT', artist: 'Jaz', service: 'Custom Tattoo', placement: 'Ribs', size: 'Small (8x10 cm)', brief: 'Fine-line botanical sampaguita stem with subtle dot shading along the left ribcage.', date: manilaDate(4), timeSlot: '11:00 AM PHT', clientLocation: 'Local (Philippines)', clientName: 'Camille Soriano', clientEmail: 'camille@example.com', clientPhone: '+63 917 000 4419', paymentChannel: 'GCash', depositRef: 'GCASH-774102938', pegs: [{ name: 'botanical-reference', svg: createWorkPlateSvg(3) }], receipt: { name: 'gcash-slip', svg: createWorkPlateSvg(1, '#3F8767') }, status: 'Confirmed', studioNote: 'Deposit verified. Stencil draft 24h prior.' },
+      { id: 'ART-2026-4075', createdAt: '2026-11-24 11:40 PHT', artist: 'Dudayism', service: 'Body Piercing', placement: 'Piercing', size: 'Body Piercing Placement', brief: 'Double helix and conch piercing with implant-grade titanium flatbacks.', date: manilaDate(6), timeSlot: '5:00 PM PHT', clientLocation: 'Local (Philippines)', clientName: 'Trisha Lim', clientEmail: 'trisha@example.com', clientPhone: '+63 918 000 9120', paymentChannel: 'BPI', depositRef: 'BPI-20261124-882', pegs: [], receipt: { name: 'bpi-instapay', svg: createWorkPlateSvg(2) }, status: 'Pending', studioNote: '' },
+    ];
+
+    function loadState(key, fallback) {
+      try {
+        const raw = localStorage.getItem(key);
+        if (!raw) return JSON.parse(JSON.stringify(fallback));
+        const parsed = JSON.parse(raw);
+        return Array.isArray(parsed) ? parsed : JSON.parse(JSON.stringify(fallback));
+      } catch (e) { return JSON.parse(JSON.stringify(fallback)); }
+    }
+    function saveState(key, data) {
+      try { localStorage.setItem(key, JSON.stringify(data)); return true; }
+      catch (e) { return false; }
+    }
+    let bookings = loadState(KEYS.bookings, DEFAULT_BOOKINGS);
+    let blockedDates = loadState(KEYS.blocked, DEFAULT_BLOCKED);
+
+    let activeStyle = 'All', activeSkin = 'all', openArtistId = 'mico';
+    let currentStep = 1, isAdminView = false, isAdminAuthed = false;
+    let activeAdminTab = 'requests', activeStatus = 'All', inspectedId = null;
+    let failedLogins = 0, lockUntil = 0;
+
+    const draft = {
+      artist: 'Sir Mico Geologo', service: 'Custom Tattoo', placement: 'Forearm', size: '', brief: '',
+      pegs: [], date: '', timeSlot: SLOTS[0], clientLocation: LOCATIONS[0].v,
+      clientName: '', clientEmail: '', clientPhone: '', paymentChannel: 'GCash', depositRef: '', receipt: null,
+    };
+
+    function slotTaken(artist, date, slot, ignoreId) {
+      const active = bookings.filter(b => b.id !== ignoreId && b.date === date && b.timeSlot === slot && b.status !== 'Declined');
+      if (active.length >= ARTISTS.length) return true;
+      return artist !== 'Studio Match' && active.some(b => b.artist === artist);
+    }
+    function findBlock(artist, date) {
+      return blockedDates.find(b => b.date === date && (b.artist === 'Whole Studio' || b.artist === artist));
+    }
+    function dateIssue(artist, date) {
+      if (!date) return null;
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return 'Please enter a valid date.';
+      if (date < manilaDate(0)) return 'That date has already passed in Manila.';
+      if (CONFIG.closedDays.includes(weekday(date))) return 'The studio is closed on Mondays. Please choose Tuesday to Sunday.';
+      const blk = findBlock(artist, date);
+      if (blk) return `${blk.artist} is unavailable on ${prettyDate(date)} (${blk.reason}).`;
+      return null;
+    }
+    function slotAvailability(artist, date) {
+      return SLOTS.map(s => ({ slot: s, taken: !!date && slotTaken(artist, date, s) }));
+    }
+
+    function toast(message, tone) {
+      const c = $('toastContainer'); const t = document.createElement('div');
+      const border = tone === 'sage' ? 'border-sage' : tone === 'flare' ? 'border-flare' : 'border-bone/40';
+      t.className = `pointer-events-auto px-4 py-3 border ${border} bg-ink2 shadow-xl text-sm transition-opacity duration-300`;
+      t.textContent = message; c.appendChild(t);
+      setTimeout(() => { t.style.opacity = '0'; setTimeout(() => t.remove(), 300); }, 3600);
+    }
+    function copyText(text, label) {
+      const done = () => toast(`${label} copied.`, 'sage');
+      const fallback = () => {
+        const ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;left:-9999px';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy') ? done() : toast(`Copy manually: ${text}`); } catch (e) { toast(`Copy manually: ${text}`); }
+        ta.remove();
+      };
+      if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
+    }
+
+    const modalStack = [];
+    function openModal(el, panel, opener) {
+      el.classList.remove('hidden'); document.body.style.overflow = 'hidden';
+      modalStack.push({ el, opener: opener || document.activeElement });
+      const f = panel.querySelector('button, [href], input, select, textarea') || panel; (f.focus && f.focus());
+    }
+    function closeModal(el) {
+      el.classList.add('hidden');
+      const i = modalStack.findIndex(m => m.el === el); if (i < 0) return;
+      const [m] = modalStack.splice(i, 1);
+      if (!modalStack.length) document.body.style.overflow = '';
+      if (m.opener && document.contains(m.opener) && m.opener.focus) m.opener.focus();
+    }
+    document.addEventListener('keydown', (e) => {
+      const top = modalStack[modalStack.length - 1]; if (!top) return;
+      if (e.key === 'Escape') { top.el.id === 'lightboxModal' ? closeLightbox() : closeDrawer(); return; }
+      if (e.key !== 'Tab') return;
+      const f = Array.from(top.el.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])')).filter(x => !x.disabled && x.offsetParent !== null);
+      if (!f.length) return;
+      const first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    });
+
+    function renderChoices(containerId, options, selected, onPick, opts) {
+      const c = $(containerId); const o = opts || {};
+      c.innerHTML = options.map(opt => {
+        const v = typeof opt === 'string' ? opt : opt.v; const d = typeof opt === 'string' ? '' : (opt.d || '');
+        const dis = !!(typeof opt === 'object' && opt.disabled);
+        return `<button type="button" data-v="${esc(v)}" aria-pressed="${v === selected}" ${dis ? 'disabled' : ''} class="chip ${o.mono ? 'font-mono text-xs uppercase tracking-wider' : ''}">
+          <span class="block text-sm font-medium">${esc(v)}</span>${d ? `<span class="chip-sub block text-xs text-mute mt-0.5">${esc(d)}</span>` : ''}</button>`;
+      }).join('');
+      c.querySelectorAll('button').forEach(b => b.addEventListener('click', () => onPick(b.getAttribute('data-v'))));
+    }
+
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const inkPaths = Array.from(document.querySelectorAll('#heroArtSvg .ink'));
+    const lens = inkPaths.map(p => { try { return p.getTotalLength(); } catch (e) { return 0; } });
+    inkPaths.forEach((p, i) => { if (lens[i]) { p.style.strokeDasharray = lens[i]; p.style.strokeDashoffset = 0; } });
+    let ticking = false;
+    function onScroll() {
+      const y = window.scrollY || 0, docH = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      $('globalScrollBar').style.width = Math.min(100, y / docH * 100) + '%';
+      const p = Math.min(1, y / 520);
+      $('heroScrollPct').textContent = 'Ink ' + String(Math.round((1 - p) * 100)).padStart(2, '0') + '%';
+      if (reduceMotion) return;
+      inkPaths.forEach((path, i) => { if (lens[i]) path.style.strokeDashoffset = (lens[i] * p * 0.35).toFixed(1); });
+      $('heroOrbitGroup').setAttribute('transform', `translate(260 190) rotate(${(p * 30).toFixed(1)})`);
+    }
+    window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { onScroll(); ticking = false; }); } }, { passive: true });
+    onScroll();
+
+    const reveals = document.querySelectorAll('.reveal');
+    if (typeof window.IntersectionObserver === 'function' && !reduceMotion) {
+      const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+      reveals.forEach(r => io.observe(r));
+    } else reveals.forEach(r => r.classList.add('in'));
+
+    function renderStyleFilters() {
+      const bar = $('styleFilterBar');
+      bar.innerHTML = STYLE_FILTERS.map(s => `<button type="button" data-style="${esc(s)}" aria-pressed="${s === activeStyle}" class="chip !py-2 font-mono text-xs uppercase tracking-wider">${esc(s)}</button>`).join('');
+      bar.querySelectorAll('button').forEach(b => b.addEventListener('click', () => { activeStyle = b.dataset.style; renderStyleFilters(); renderArtists(); }));
+    }
+
+    function renderArtists() {
+      const grid = $('artistsGrid');
+      const list = ARTISTS.filter(a => activeStyle === 'All' || a.tags.includes(activeStyle));
+      if (!list.length) { grid.innerHTML = `<p class="py-12 text-mute">No resident artists match this style.</p>`; return; }
+      if (!list.some(a => a.id === openArtistId)) openArtistId = list[0].id;
+      grid.innerHTML = list.map((a) => {
+        const idx = ARTISTS.indexOf(a); const open = a.id === openArtistId;
+        const works = a.works.filter(w => activeSkin === 'all' || w.state === activeSkin);
+        return `
+        <article class="border-b hl">
+          <h3>
+            <button type="button" class="artist-row w-full text-left py-6 sm:py-8 grid grid-cols-12 gap-3 items-center group" aria-expanded="${open}" aria-controls="panel-${a.id}" id="row-${a.id}" data-artist-id="${a.id}">
+              <span class="col-span-2 sm:col-span-1 num-outline-lt text-5xl sm:text-6xl">0${idx + 1}</span>
+              <span class="col-span-10 sm:col-span-6 font-display font-black uppercase text-4xl sm:text-6xl lg:text-7xl leading-none group-hover:text-flarelt transition-colors">${esc(a.name)}</span>
+              <span class="hidden sm:block sm:col-span-4 font-mono text-[11px] uppercase tracking-[.15em] text-mute">${esc(a.tags.join(' · '))}</span>
+              <span class="hidden sm:flex sm:col-span-1 justify-end text-3xl font-light" aria-hidden="true">${open ? '−' : '+'}</span>
+            </button>
+          </h3>
+          <div id="panel-${a.id}" role="region" aria-labelledby="row-${a.id}" class="${open ? '' : 'hidden'} pb-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+              <div class="lg:col-span-3">
+                <div class="aspect-[4/5] border hl overflow-hidden bg-ink2">
+                  <img src="${esc(a.portrait)}" alt="${esc(a.name)}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" />
+                  <div class="hidden w-full h-full">${portraitSvg(idx)}</div>
+                </div>
+                <p class="font-mono text-[9px] uppercase tracking-wider text-mute mt-2">${esc(a.portrait)}</p>
+              </div>
+              <div class="lg:col-span-4 space-y-4">
+                <p class="font-mono text-[11px] uppercase tracking-[.2em] text-flarelt">${esc(a.role)}</p>
+                <p class="font-serif italic text-2xl leading-snug">${esc(a.accolade)}</p>
+                <p class="text-mute leading-relaxed">${esc(a.bio)}</p>
+                <div class="flex flex-wrap gap-1.5">${a.tags.map(t => `<span class="px-2.5 py-1 border hl font-mono text-[10px] uppercase tracking-wider">${esc(t)}</span>`).join('')}</div>
+                <button type="button" data-book-artist="${esc(a.name)}" class="book-artist inline-flex items-center gap-2 mt-2 px-5 py-3 bg-bone text-ink hover:bg-flarelt text-sm font-medium transition-colors">Book with ${esc(a.short)} →</button>
+              </div>
+              <div class="lg:col-span-5">
+                <p class="font-mono text-[10px] uppercase tracking-[.2em] text-mute mb-3">Selected work (${works.length})</p>
+                ${works.length ? `<div class="grid grid-cols-3 gap-2.5">${works.map(w => `
+                  <button type="button" class="work-thumb relative aspect-square overflow-hidden border hl hover:border-flarelt transition-colors text-left bg-ink2" aria-label="Inspect ${esc(w.title)}, ${esc(w.badge)}" data-artist="${esc(a.name)}" data-title="${esc(w.title)}" data-badge="${esc(w.badge)}" data-img="${esc(w.img)}" data-seed="${w.seed}">
+                    <img src="${esc(w.img)}" alt="${esc(w.title)}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" />
+                    <div class="hidden w-full h-full">${createWorkPlateSvg(w.seed)}</div>
+                    <span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-wider ${w.state === 'healed' ? 'bg-ink text-bone' : 'bg-flare text-bone'}">${esc(w.badge)}</span>
+                  </button>`).join('')}</div>` : `<p class="text-sm text-mute border hl p-6">No ${esc(activeSkin)} pieces to show for ${esc(a.short)} yet.</p>`}
+              </div>
+            </div>
+          </div>
+        </article>`;
+      }).join('');
+
+      grid.querySelectorAll('.artist-row').forEach(b => b.addEventListener('click', () => {
+        const id = b.dataset.artistId; openArtistId = openArtistId === id ? null : id; renderArtists();
+        const nb = $('row-' + id); if (nb) nb.focus();
+      }));
+      grid.querySelectorAll('.work-thumb').forEach(b => b.addEventListener('click', () => openLightbox({
+        meta: `${b.dataset.artist} · ${b.dataset.badge}`,
+        title: b.dataset.title,
+        imageSrc: b.dataset.img,
+        svgHtml: createWorkPlateSvg(Number(b.dataset.seed))
+      }, b)));
+      grid.querySelectorAll('.book-artist').forEach(b => b.addEventListener('click', () => {
+        draft.artist = b.dataset.bookArtist; if (draft.service === 'Body Piercing' && draft.artist !== 'Dudayism') draft.service = 'Custom Tattoo';
+        showFormMode(); goToStep(1); renderAll(); $('book').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+        toast(`${b.dataset.bookArtist} selected.`);
+      }));
+    }
+    document.querySelectorAll('.skin-btn').forEach(b => b.addEventListener('click', () => {
+      activeSkin = b.dataset.skin; document.querySelectorAll('.skin-btn').forEach(x => x.setAttribute('aria-pressed', String(x === b))); renderArtists();
+    }));
+
+    function syncFromInputs() {
+      draft.size = $('approxSizeSelect').value; draft.brief = $('designBriefInput').value.trim();
+      draft.date = $('preferredDateInput').value; draft.clientName = $('clientNameInput').value.trim();
+      draft.clientEmail = $('clientEmailInput').value.trim(); draft.clientPhone = $('clientPhoneInput').value.trim();
+      draft.depositRef = $('depositRefInput').value.trim();
+    }
+    function renderArtistSelector() {
+      renderChoices('artistSelectGrid', ARTISTS.map(a => ({ v: a.name, d: a.tags.join(', ') })).concat([{ v: 'Studio Match', d: 'We match your peg to the best artist' }]), draft.artist, (v) => { draft.artist = v; if (v !== 'Dudayism' && v !== 'Studio Match' && draft.service === 'Body Piercing') { draft.service = 'Custom Tattoo'; } renderAll(); });
+    }
+    function renderServices() { renderChoices('serviceGrid', SERVICES, draft.service, (v) => { draft.service = v; if (v === 'Body Piercing') { draft.placement = 'Piercing'; if (draft.artist !== 'Dudayism' && draft.artist !== 'Studio Match') draft.artist = 'Dudayism'; } renderAll(); }); }
+    function renderPlacements() { renderChoices('placementGrid', PLACEMENTS, draft.placement, (v) => { draft.placement = v; renderPlacements(); renderTicket(); }, { mono: true }); }
+    function renderLocations() {
+      renderChoices('locGrid', LOCATIONS, draft.clientLocation, (v) => { draft.clientLocation = v; renderLocations(); renderTicket(); });
+      $('ofwTimezoneNote').classList.toggle('hidden', draft.clientLocation !== 'Overseas / OFW');
+    }
+    function renderSlots() {
+      const av = slotAvailability(draft.artist, draft.date);
+      if (av.find(a => a.slot === draft.timeSlot && a.taken)) { const free = av.find(a => !a.taken); if (free) draft.timeSlot = free.slot; }
+      renderChoices('timeSlotGrid', av.map(a => ({ v: a.slot, d: a.taken ? 'Booked' : '', disabled: a.taken })), draft.timeSlot, (v) => { draft.timeSlot = v; renderSlots(); renderTicket(); }, { mono: true });
+    }
+    function renderBlockedHint() {
+      const hint = $('artistBlockedListHint');
+      const rel = blockedDates.filter(b => b.date >= manilaDate(0) && (b.artist === 'Whole Studio' || b.artist === draft.artist));
+      hint.innerHTML = rel.length
+        ? `<span class="font-mono text-[10px] uppercase tracking-wider block mb-1.5">Unavailable for ${esc(draft.artist)}</span><div class="flex flex-wrap gap-1.5">${rel.map(b => `<span class="px-2 py-0.5 border border-flare/50 bg-flare/10 font-mono text-[10px]">${esc(prettyDate(b.date))} · ${esc(b.reason)}</span>`).join('')}</div>`
+        : `<span class="font-mono text-[11px] text-sage" style="color:#5DB28F">No blocked dates for ${esc(draft.artist)}.</span>`;
+    }
+    function checkDate() {
+      draft.date = $('preferredDateInput').value;
+      const issue = dateIssue(draft.artist, draft.date);
+      $('blockedDateWarning').classList.toggle('hidden', !issue);
+      $('blockedDateWarningText').textContent = issue || '';
+      renderSlots(); return issue;
+    }
+    function renderPayments() {
+      $('paymentTabs').innerHTML = PAYMENT_CHANNELS.map(c => `<button type="button" role="tab" data-pay="${c.id}" aria-pressed="${c.id === draft.paymentChannel}" class="chip !py-2 font-mono text-xs">${esc(c.label)}</button>`).join('');
+      $('paymentTabs').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { draft.paymentChannel = b.dataset.pay; renderPayments(); renderTicket(); }));
+      const cur = PAYMENT_CHANNELS.find(c => c.id === draft.paymentChannel);
+      $('paymentDetailsCard').innerHTML = `<div class="space-y-1"><p class="font-mono text-[10px] uppercase tracking-widest text-flarelt">${esc(cur.label)} · sample account, replace before launch</p><p class="text-sm font-medium">${esc(cur.accountName)}</p><p class="font-mono text-lg tracking-wide">${esc(cur.accountValue)}</p><p class="text-xs text-mute pt-1">${esc(cur.note)}</p></div><button type="button" id="copyPay" class="shrink-0 px-4 py-2.5 border border-flarelt text-flarelt hover:bg-flare hover:text-bone text-xs font-mono uppercase tracking-wider transition-colors">Copy details</button>`;
+      $('copyPay').addEventListener('click', () => copyText(cur.accountValue, cur.label));
+    }
+
+    function renderTicket() {
+      syncFromInputs();
+      const row = (k, v) => `<div class="flex justify-between gap-4 border-b hl-bone pb-2"><dt class="font-mono text-[10px] uppercase tracking-[.18em] text-mutedk pt-0.5">${k}</dt><dd class="text-right font-medium">${v || '<span class="text-mutedk font-normal">—</span>'}</dd></div>`;
+      $('ticketBody').innerHTML = row('Artist', esc(draft.artist)) + row('Service', esc(draft.service)) + row('Placement', esc(draft.placement) + (draft.size ? `<br/><span class="font-normal text-xs">${esc(draft.size)}</span>` : '')) +
+        row('Slot', draft.date ? `${esc(prettyDate(draft.date))}<br/><span class="font-mono text-xs font-normal">${esc(draft.timeSlot)}</span>` : '') + row('Client', esc(draft.clientName)) + row('Pay via', esc(draft.paymentChannel));
+      $('ticketNo').textContent = String(draft.clientName.length * 37 + draft.placement.length * 11 + 1000).slice(-4);
+    }
+    function renderAll() { renderArtistSelector(); renderServices(); renderPlacements(); renderLocations(); renderBlockedHint(); checkDate(); renderPayments(); renderTicket(); }
+
+    function compressImage(file, max, q) {
+      return new Promise((resolve, reject) => {
+        if (!file.type.startsWith('image/')) return reject(new Error('not-image'));
+        if (file.size > CONFIG.maxFileBytes) return reject(new Error('too-big'));
+        const url = URL.createObjectURL(file); const img = new Image();
+        img.onload = () => {
+          const s = Math.min(1, max / Math.max(img.width, img.height)); const c = document.createElement('canvas');
+          c.width = Math.max(1, Math.round(img.width * s)); c.height = Math.max(1, Math.round(img.height * s));
+          const ctx = c.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height); ctx.drawImage(img, 0, 0, c.width, c.height);
+          URL.revokeObjectURL(url); resolve({ name: file.name.slice(0, 60), dataUrl: c.toDataURL('image/jpeg', q) });
+        };
+        img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('unreadable')); };
+        img.src = url;
+      });
+    }
+    const uploadErr = (e) => toast(e.message === 'too-big' ? 'That image is over 8MB.' : e.message === 'not-image' ? 'Please choose an image file.' : 'Could not read that image.', 'flare');
+
+    $('pegFileInput').addEventListener('change', async (e) => {
+      const files = Array.from(e.target.files || []); e.target.value = '';
+      for (const f of files) {
+        if (draft.pegs.length >= CONFIG.maxPegs) { toast(`Maximum ${CONFIG.maxPegs} reference photos.`, 'flare'); break; }
+        try { draft.pegs.push(await compressImage(f, 1100, 0.78)); } catch (err) { uploadErr(err); }
+      }
+      renderPegs();
+    });
+    function renderPegs() {
+      $('pegPreviewGrid').innerHTML = draft.pegs.map((p, i) => `<div class="border hl overflow-hidden"><img src="${safeImg(p.dataUrl)}" alt="Reference ${i + 1}: ${esc(p.name)}" class="w-full h-24 object-cover"/><div class="p-2 flex justify-between gap-1 text-[10px] font-mono text-mute"><span class="truncate">${esc(p.name)}</span><button type="button" data-rm="${i}" class="text-flarelt hover:underline shrink-0" aria-label="Remove ${esc(p.name)}">Remove</button></div></div>`).join('');
+      $('pegPreviewGrid').querySelectorAll('[data-rm]').forEach(b => b.addEventListener('click', () => { draft.pegs.splice(Number(b.dataset.rm), 1); renderPegs(); }));
+    }
+    $('receiptFileInput').addEventListener('change', async (e) => {
+      const f = (e.target.files || [])[0]; e.target.value = ''; if (!f) return;
+      try { draft.receipt = await compressImage(f, 1100, 0.8); renderReceipt(); } catch (err) { uploadErr(err); }
+    });
+    function renderReceipt() {
+      const box = $('receiptPreviewBox');
+      if (!draft.receipt) { box.innerHTML = ''; return; }
+      box.innerHTML = `<div class="flex items-center gap-3 p-2.5 border border-sage"><img src="${safeImg(draft.receipt.dataUrl)}" alt="Receipt preview" class="w-14 h-14 object-cover"/><div class="min-w-0 flex-1"><p class="text-xs truncate">${esc(draft.receipt.name)}</p><p class="font-mono text-[10px]" style="color:#5DB28F">Ready</p></div><button type="button" id="rmReceipt" class="px-2 text-xs font-mono text-flarelt hover:underline">Remove</button></div>`;
+      $('rmReceipt').addEventListener('click', () => { draft.receipt = null; renderReceipt(); });
+    }
+
+    const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+    function showError(msg, focusEl) {
+      const b = $('bookingErrorBanner'); b.classList.toggle('hidden', !msg); $('bookingErrorText').textContent = msg || '';
+      if (msg) { b.focus(); if (focusEl) setTimeout(() => focusEl.focus(), 0); }
+    }
+    function validateStep(step, quiet) {
+      syncFromInputs(); const fail = (m, el) => { if (!quiet) showError(m, el); return false; }; if (!quiet) showError('');
+      if (step === 1) {
+        if (draft.service === 'Body Piercing' && draft.artist !== 'Dudayism' && draft.artist !== 'Studio Match') return fail('Piercing is done by Dudayism. Pick Dudayism or Studio Match.');
+      }
+      if (step === 2) {
+        if (!draft.size) return fail('Please select an approximate size.', $('approxSizeSelect'));
+        if (draft.brief.length < 10) return fail('Please add a short design brief (at least 10 characters).', $('designBriefInput'));
+      }
+      if (step === 3) {
+        if (!draft.date) return fail('Please choose your preferred Manila date.', $('preferredDateInput'));
+        const issue = dateIssue(draft.artist, draft.date); if (issue) return fail(issue, $('preferredDateInput'));
+        if (slotTaken(draft.artist, draft.date, draft.timeSlot)) return fail('That time slot was just taken. Please pick another.');
+        if (draft.clientName.length < 2) return fail('Please enter your full name.', $('clientNameInput'));
+        if (!EMAIL_RE.test(draft.clientEmail)) return fail('Please enter a valid email address.', $('clientEmailInput'));
+        const digits = draft.clientPhone.replace(/\D/g, '');
+        if (!/^[+\d][\d\s()\-+]*$/.test(draft.clientPhone) || digits.length < 7 || digits.length > 15) return fail('Please enter a valid mobile, WhatsApp or Viber number.', $('clientPhoneInput'));
+      }
+      if (step === 4) {
+        if (draft.depositRef.length < 5) return fail('Please enter the reference number from your transfer.', $('depositRefInput'));
+        if (bookings.some(b => (b.depositRef || '').toLowerCase() === draft.depositRef.toLowerCase())) return fail('That deposit reference has already been used on another booking.', $('depositRefInput'));
+        if (!draft.receipt) return fail('Please upload a screenshot of your ₱2,000 deposit receipt.');
+      }
+      return true;
+    }
+    function goToStep(step) {
+      currentStep = step; showError('');
+      document.querySelectorAll('.step-panel').forEach(p => p.classList.toggle('hidden', Number(p.dataset.stepPanel) !== step));
+      document.querySelectorAll('.step-pill').forEach(p => {
+        const n = Number(p.dataset.stepNav);
+        p.className = `step-pill text-left py-4 pr-2 border-t-2 ${n === step ? 'border-bone' : n < step ? 'border-sage' : 'border-transparent text-mute'}`;
+        n === step ? p.setAttribute('aria-current', 'step') : p.removeAttribute('aria-current');
+      });
+      $('prevStepBtn').classList.toggle('hidden', step === 1);
+      $('nextStepBtn').classList.toggle('hidden', step === 4);
+      $('submitBookingBtn').classList.toggle('hidden', step !== 4);
+      if (step === 3) { renderBlockedHint(); checkDate(); }
+      renderTicket();
+    }
+    $('nextStepBtn').addEventListener('click', () => { if (validateStep(currentStep)) goToStep(Math.min(4, currentStep + 1)); });
+    $('prevStepBtn').addEventListener('click', () => goToStep(Math.max(1, currentStep - 1)));
+    document.querySelectorAll('.step-pill').forEach(p => p.addEventListener('click', () => {
+      const t = Number(p.dataset.stepNav);
+      if (t <= currentStep) return goToStep(t);
+      for (let s = currentStep; s < t; s++) { if (!validateStep(s)) { goToStep(s); validateStep(s); return; } }
+      goToStep(t);
+    }));
+    ['approxSizeSelect', 'designBriefInput', 'clientNameInput', 'clientEmailInput', 'clientPhoneInput', 'depositRefInput'].forEach(id => $(id).addEventListener('input', () => { renderTicket(); if (id === 'designBriefInput') $('briefCount').textContent = $(id).value.length; }));
+    $('preferredDateInput').addEventListener('change', () => { checkDate(); renderTicket(); });
+
+    function uniqueId() { let id; do { id = `ART-2026-${Math.floor(1000 + Math.random() * 9000)}`; } while (bookings.some(b => b.id === id)); return id; }
+
+    $('bookingForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      for (let s = 1; s <= 4; s++) { if (!validateStep(s)) { goToStep(s); validateStep(s); return; } }
+      bookings = loadState(KEYS.bookings, bookings);
+      if (slotTaken(draft.artist, draft.date, draft.timeSlot)) { goToStep(3); showError('That slot was just taken. Please choose another time.'); return; }
+      const nb = { id: uniqueId(), createdAt: new Intl.DateTimeFormat('en-PH', { timeZone: TZ, dateStyle: 'medium', timeStyle: 'short' }).format(new Date()) + ' PHT',
+        artist: draft.artist, service: draft.service, placement: draft.placement, size: draft.size, brief: draft.brief, date: draft.date, timeSlot: draft.timeSlot,
+        clientLocation: draft.clientLocation, clientName: draft.clientName, clientEmail: draft.clientEmail, clientPhone: draft.clientPhone,
+        paymentChannel: draft.paymentChannel, depositRef: draft.depositRef, pegs: draft.pegs.map(p => ({ ...p })), receipt: { ...draft.receipt }, status: 'Pending', studioNote: '' };
+      bookings.unshift(nb);
+      if (!saveState(KEYS.bookings, bookings)) {
+        bookings.shift(); showError('Your browser storage is full, so this preview could not save the booking. Remove a reference photo and try again.'); return;
+      }
+      refreshAdminBits();
+      $('confirmBookingId').textContent = nb.id;
+      $('confirmDetailsGrid').innerHTML = [['Client', nb.clientName, nb.clientLocation], ['Artist', nb.artist, `${nb.service} · ${nb.placement}`], ['Slot & deposit', `${prettyDate(nb.date)} · ${nb.timeSlot}`, `${nb.paymentChannel} · Ref ${nb.depositRef}`]]
+        .map(([k, a, b]) => `<div class="p-4 border hl"><span class="font-mono text-[10px] uppercase tracking-widest text-mute block">${k}</span><p class="font-medium mt-1">${esc(a)}</p><p class="text-xs text-mute mt-0.5">${esc(b)}</p></div>`).join('');
+      $('bookingFormContainer').classList.add('hidden'); $('bookingConfirmationCard').classList.remove('hidden'); $('bookingConfirmationCard').focus();
+      toast(`Booking ${nb.id} submitted.`, 'sage');
+    });
+    function showFormMode() { $('bookingConfirmationCard').classList.add('hidden'); $('bookingFormContainer').classList.remove('hidden'); }
+    $('bookAnotherBtn').addEventListener('click', () => {
+      $('bookingForm').reset(); Object.assign(draft, { pegs: [], receipt: null, date: '', size: '', brief: '', depositRef: '', clientName: '', clientEmail: '', clientPhone: '' });
+      $('briefCount').textContent = '0'; renderPegs(); renderReceipt(); showFormMode(); goToStep(1); renderAll();
+    });
+    $('openInAdminBtn').addEventListener('click', () => toggleAdmin(true));
+
+    function toggleAdmin(force) {
+      isAdminView = typeof force === 'boolean' ? force : !isAdminView;
+      $('publicSiteView').classList.toggle('hidden', isAdminView); $('adminDashboardView').classList.toggle('hidden', !isAdminView);
+      $('publicNavLinks').classList.toggle('hidden', isAdminView); $('adminToggleText').textContent = isAdminView ? 'Public site' : 'Studio Admin';
+      window.scrollTo(0, 0); if (isAdminView) renderAdmin(); else onScroll();
+    }
+    $('adminToggleBtn').addEventListener('click', () => toggleAdmin());
+    $('adminBackToSiteBtn').addEventListener('click', () => toggleAdmin(false));
+    $('brandHomeLink').addEventListener('click', () => { if (isAdminView) toggleAdmin(false); });
+    $('mobileMenuBtn').addEventListener('click', () => { const d = $('mobileNavDrawer'); const open = !d.classList.contains('hidden'); d.classList.toggle('hidden', open); $('mobileMenuBtn').setAttribute('aria-expanded', String(!open)); });
+    document.querySelectorAll('.mobile-nav-link').forEach(l => l.addEventListener('click', () => { if (isAdminView) toggleAdmin(false); $('mobileNavDrawer').classList.add('hidden'); $('mobileMenuBtn').setAttribute('aria-expanded', 'false'); }));
+
+    $('adminLoginForm').addEventListener('submit', (e) => {
+      e.preventDefault(); const err = $('adminLoginError');
+      if (Date.now() < lockUntil) { err.classList.remove('hidden'); err.textContent = `Too many attempts. Try again in ${Math.ceil((lockUntil - Date.now()) / 1000)}s.`; return; }
+      if ($('adminPasscodeInput').value.trim() === CONFIG.adminPass) { isAdminAuthed = true; failedLogins = 0; err.classList.add('hidden'); $('adminPasscodeInput').value = ''; renderAdmin(); toast('Signed in.', 'sage'); }
+      else { failedLogins++; if (failedLogins >= 5) { lockUntil = Date.now() + 30000; failedLogins = 0; } err.classList.remove('hidden'); err.textContent = 'Incorrect passcode.'; }
+    });
+    $('adminSignOutBtn').addEventListener('click', () => { isAdminAuthed = false; closeDrawer(); renderAdmin(); toast('Signed out.'); });
+
+    function refreshAdminBits() {
+      const pending = bookings.filter(b => b.status === 'Pending').length;
+      $('statPendingCount').textContent = pending; $('statConfirmedCount').textContent = bookings.filter(b => b.status === 'Confirmed').length; $('statBlockedCount').textContent = blockedDates.length;
+      const badge = $('navPendingBadge'); badge.textContent = pending; badge.classList.toggle('hidden', pending === 0);
+    }
+    function renderAdmin() {
+      $('adminLoginGate').classList.toggle('hidden', isAdminAuthed); $('adminWorkspace').classList.toggle('hidden', !isAdminAuthed);
+      refreshAdminBits(); if (!isAdminAuthed) return;
+      $('adminStatusFilterBar').innerHTML = STATUSES.map(s => `<button type="button" data-status="${s}" aria-pressed="${s === activeStatus}" class="chip !py-1.5 !px-3.5 rounded-full font-mono text-xs">${s}</button>`).join('');
+      $('adminStatusFilterBar').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { activeStatus = b.dataset.status; renderAdmin(); }));
+      renderRequests(); renderBlocked();
+      $('blockArtistSelect').innerHTML = ['Whole Studio'].concat(ARTISTS.map(a => a.name)).map(n => `<option>${esc(n)}</option>`).join('');
+    }
+    document.querySelectorAll('.admin-tab').forEach(b => b.addEventListener('click', () => {
+      activeAdminTab = b.dataset.adminTab; document.querySelectorAll('.admin-tab').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+      $('adminTabRequests').classList.toggle('hidden', activeAdminTab !== 'requests'); $('adminTabBlocked').classList.toggle('hidden', activeAdminTab !== 'blocked');
+    }));
+    function badge(status) {
+      const m = { Pending: 'bg-bone/10 text-bone border-bone/40', Confirmed: 'text-[#5DB28F] border-sage bg-sage/15', Rescheduled: 'text-bone border-bone/50', Declined: 'text-flarelt border-flare/60 bg-flare/10' };
+      return `<span class="inline-block px-2.5 py-0.5 rounded-full border font-mono text-[10px] uppercase tracking-wider ${m[status] || m.Pending}">${esc(status)}</span>`;
+    }
+    function renderRequests() {
+      const list = bookings.filter(b => activeStatus === 'All' || b.status === activeStatus);
+      $('adminRequestsTableBody').innerHTML = list.length ? list.map(b => `
+        <tr class="hover:bg-ink3 transition-colors">
+          <td class="py-4 px-4 font-mono text-xs text-flarelt whitespace-nowrap">${esc(b.id)}</td>
+          <td class="py-4 px-4"><p class="font-medium">${esc(b.clientName)}</p><p class="font-mono text-[10px] text-mute">${esc(b.clientLocation)}</p></td>
+          <td class="py-4 px-4"><p>${esc(b.artist)}</p><p class="text-xs text-mute">${esc(b.service)} · ${esc(b.placement)}</p></td>
+          <td class="py-4 px-4 font-mono text-xs whitespace-nowrap">${esc(b.date)}<br/><span class="text-mute">${esc(b.timeSlot)}</span></td>
+          <td class="py-4 px-4 font-mono text-xs text-mute whitespace-nowrap">${esc(b.paymentChannel)}<br/><span class="text-bone/80">${esc(b.depositRef)}</span></td>
+          <td class="py-4 px-4 whitespace-nowrap">${badge(b.status)}</td>
+          <td class="py-4 px-4 text-right"><button type="button" data-inspect="${esc(b.id)}" class="px-3 py-1.5 border hl hover:border-bone text-xs font-mono" aria-label="Inspect ${esc(b.id)}">Inspect</button></td>
+        </tr>`).join('') : `<tr><td colspan="7" class="py-10 px-4 text-center text-mute font-mono text-xs">No requests under "${esc(activeStatus)}".</td></tr>`;
+      $('adminRequestsTableBody').querySelectorAll('[data-inspect]').forEach(b => b.addEventListener('click', () => openDrawer(b.dataset.inspect, b)));
+    }
+
+    function persist(toastMsg, tone) {
+      if (!saveState(KEYS.bookings, bookings)) toast('Could not save: browser storage is full.', 'flare'); else toast(toastMsg, tone);
+      refreshAdminBits(); renderRequests(); if (inspectedId) openDrawer(inspectedId);
+    }
+    function openDrawer(id, opener) {
+      const b = bookings.find(x => x.id === id); if (!b) return; inspectedId = id;
+      $('drawerBookingId').textContent = `${b.id} · ${b.createdAt}`; $('drawerTitle').textContent = b.clientName;
+      const media = (o) => o && safeImg(o.dataUrl) ? `<img src="${safeImg(o.dataUrl)}" alt="${esc(o.name)}" class="w-full h-full object-cover"/>` : (o && o.svg ? o.svg : '');
+      const pegs = (b.pegs || []).length ? b.pegs.map((p, i) => `<button type="button" data-zoom-peg="${i}" class="border hl hover:border-flarelt overflow-hidden aspect-square relative" aria-label="Zoom reference ${i + 1}">${media(p)}</button>`).join('') : `<p class="text-xs text-mute col-span-3">No reference photos attached.</p>`;
+      const rcpt = b.receipt ? `<button type="button" id="zoomReceiptBtn" class="w-full border hl hover:border-flarelt p-3 flex items-center gap-4 text-left"><div class="w-20 h-20 border hl overflow-hidden shrink-0">${media(b.receipt)}</div><div><p class="font-mono text-xs text-flarelt uppercase">${esc(b.paymentChannel)} slip</p><p class="font-mono text-sm mt-1">Ref: ${esc(b.depositRef)}</p><p class="text-xs text-mute mt-1">Click to zoom</p></div></button>` : `<p class="text-xs text-mute">No receipt uploaded.</p>`;
+      const cell = (k, v, cls) => `<div><span class="font-mono text-[10px] text-mute block uppercase">${k}</span><span class="${cls || ''}">${v}</span></div>`;
+      $('drawerContent').innerHTML = `
+        <div class="flex items-center justify-between">${badge(b.status)}<span class="font-mono text-xs text-mute">${esc(b.clientLocation)}</span></div>
+        <div class="grid grid-cols-2 gap-4 p-4 border hl bg-ink">${cell('Artist', esc(b.artist))}${cell('Service', esc(b.service))}${cell('Placement & size', `${esc(b.placement)} · ${esc(b.size)}`)}${cell('Slot (PHT)', `${esc(b.date)} · ${esc(b.timeSlot)}`, 'font-mono text-flarelt')}${cell('Email', esc(b.clientEmail), 'break-all')}${cell('Phone', esc(b.clientPhone), 'font-mono')}</div>
+        <div class="space-y-1.5"><span class="lbl">Design brief</span><p class="p-3.5 border hl bg-ink leading-relaxed whitespace-pre-wrap">${esc(b.brief)}</p></div>
+        <div class="space-y-2"><span class="lbl">Reference photos (${(b.pegs || []).length})</span><div class="grid grid-cols-3 gap-2.5">${pegs}</div></div>
+        <div class="space-y-2"><span class="lbl">Deposit receipt</span>${rcpt}</div>
+        <div class="pt-4 border-t hl space-y-4">
+          <div class="grid grid-cols-3 gap-2.5">
+            <button type="button" id="actConfirm" class="py-2.5 bg-sage hover:brightness-110 text-bone font-mono text-xs uppercase tracking-wider">Confirm</button>
+            <button type="button" id="actResched" class="py-2.5 border border-bone/50 hover:bg-bone/10 font-mono text-xs uppercase tracking-wider">Reschedule</button>
+            <button type="button" id="actDecline" class="py-2.5 border border-flare/60 hover:bg-flare/20 text-flarelt font-mono text-xs uppercase tracking-wider">Decline</button>
+          </div>
+          <div id="reschedBox" class="hidden p-4 border hl space-y-3">
+            <p class="lbl">New Manila date &amp; time</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3"><div><label for="reschedDate" class="sr-only">New date</label><input id="reschedDate" type="date" min="${manilaDate(0)}" value="${esc(b.date)}" class="fld"/></div>
+            <div><label for="reschedSlot" class="sr-only">New time slot</label><select id="reschedSlot" class="fld">${SLOTS.map(s => `<option ${s === b.timeSlot ? 'selected' : ''}>${s}</option>`).join('')}</select></div></div>
+            <p id="reschedErr" class="hidden text-xs text-flarelt font-mono" role="alert"></p>
+            <button type="button" id="saveResched" class="w-full py-2.5 bg-bone text-ink font-mono text-xs uppercase font-medium">Apply reschedule</button>
+          </div>
+          <div class="space-y-2"><label for="studioNote" class="lbl">Internal note</label><textarea id="studioNote" rows="2" maxlength="500" class="fld">${esc(b.studioNote || '')}</textarea><button type="button" id="saveNote" class="px-4 py-2 border hl hover:border-bone text-xs font-mono">Save note</button></div>
+        </div>`;
+
+      $('drawerContent').querySelectorAll('[data-zoom-peg]').forEach(btn => btn.addEventListener('click', () => { const p = b.pegs[Number(btn.dataset.zoomPeg)]; openLightbox({ meta: `${b.id} · reference`, title: p.name, imageSrc: safeImg(p.dataUrl), svgHtml: p.svg }, btn); }));
+      const zr = $('zoomReceiptBtn'); if (zr) zr.addEventListener('click', () => openLightbox({ meta: `${b.id} · ${b.paymentChannel} receipt`, title: `Ref: ${b.depositRef}`, imageSrc: safeImg(b.receipt.dataUrl), svgHtml: b.receipt.svg }, zr));
+      $('actConfirm').addEventListener('click', () => {
+        if (bookings.some(o => o.id !== b.id && o.status === 'Confirmed' && o.date === b.date && o.timeSlot === b.timeSlot && o.artist === b.artist)) { toast('Another confirmed booking holds that artist and slot.', 'flare'); return; }
+        b.status = 'Confirmed'; persist(`${b.id} confirmed.`, 'sage');
+      });
+      $('actDecline').addEventListener('click', () => { b.status = 'Declined'; persist(`${b.id} declined.`, 'flare'); });
+      $('actResched').addEventListener('click', () => $('reschedBox').classList.toggle('hidden'));
+      $('saveResched').addEventListener('click', () => {
+        const d = $('reschedDate').value, s = $('reschedSlot').value, err = $('reschedErr');
+        const issue = dateIssue(b.artist, d) || (slotTaken(b.artist, d, s, b.id) ? 'That artist and slot is already booked.' : null);
+        if (issue) { err.textContent = issue; err.classList.remove('hidden'); return; }
+        b.date = d; b.timeSlot = s; b.status = 'Rescheduled'; persist(`${b.id} moved to ${d}, ${s}.`);
+      });
+      $('saveNote').addEventListener('click', () => { b.studioNote = $('studioNote').value.trim(); persist('Note saved.', 'sage'); });
+      if ($('inspectionDrawerBackdrop').classList.contains('hidden')) openModal($('inspectionDrawerBackdrop'), $('drawerPanel'), opener);
+    }
+    function closeDrawer() { closeModal($('inspectionDrawerBackdrop')); inspectedId = null; }
+    $('closeDrawerBtn').addEventListener('click', closeDrawer);
+    $('inspectionDrawerBackdrop').addEventListener('click', (e) => { if (e.target.id === 'inspectionDrawerBackdrop') closeDrawer(); });
+
+    function renderBlocked() {
+      const list = $('blockedDatesList');
+      list.innerHTML = blockedDates.length ? blockedDates.map(b => `<div class="p-4 border border-flare/35 bg-ink flex flex-wrap items-center justify-between gap-3"><div><div class="flex items-center gap-2"><span class="font-mono text-xs text-flarelt font-medium">${esc(b.date)}</span><span class="px-2 py-0.5 border hl font-mono text-[10px]">${esc(b.artist)}</span></div><p class="text-sm mt-1">${esc(b.reason)}</p></div><button type="button" data-rm-block="${esc(b.id)}" class="px-3 py-1.5 border hl hover:border-flare text-xs font-mono text-flarelt" aria-label="Remove block on ${esc(b.date)}">Remove</button></div>`).join('') : `<p class="text-xs text-mute font-mono py-4">No blocked dates.</p>`;
+      list.querySelectorAll('[data-rm-block]').forEach(btn => btn.addEventListener('click', () => {
+        blockedDates = blockedDates.filter(x => x.id !== btn.dataset.rmBlock); saveState(KEYS.blocked, blockedDates); renderBlocked(); refreshAdminBits(); checkDate(); renderBlockedHint(); toast('Block removed. Public form updated.', 'sage');
+      }));
+    }
+    $('blockDateInput').min = manilaDate(0);
+    $('preferredDateInput').min = manilaDate(0);
+    $('blockDateForm').addEventListener('submit', (e) => {
+      e.preventDefault(); const artist = $('blockArtistSelect').value, date = $('blockDateInput').value, reason = $('blockReasonInput').value.trim();
+      if (!date || !reason) return; if (date < manilaDate(0)) { toast('Pick today or a future date.', 'flare'); return; }
+      if (blockedDates.some(b => b.date === date && b.artist === artist)) { toast('That date is already blocked for this scope.', 'flare'); return; }
+      const clash = bookings.filter(b => b.date === date && b.status !== 'Declined' && (artist === 'Whole Studio' || b.artist === artist)).length;
+      blockedDates.push({ id: `blk-${Date.now()}`, artist, date, reason }); blockedDates.sort((a, b) => a.date.localeCompare(b.date));
+      saveState(KEYS.blocked, blockedDates); $('blockDateForm').reset(); renderBlocked(); refreshAdminBits(); checkDate(); renderBlockedHint();
+      toast(clash ? `Blocked. Note: ${clash} existing booking(s) fall on ${date}; review them.` : `Blocked ${date} for ${artist}.`, clash ? 'flare' : 'sage');
+    });
+
+    function openLightbox(o, opener) {
+      $('lightboxMeta').textContent = o.meta || ''; $('lightboxTitle').textContent = o.title || '';
+      const box = $('lightboxBody');
+      if (o.imageSrc) {
+        box.innerHTML = `<img src="${esc(o.imageSrc)}" alt="${esc(o.title)}" class="max-h-[68vh] w-auto object-contain" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" /><div class="hidden w-full max-w-md aspect-square p-4">${o.svgHtml || ''}</div>`;
+      } else {
+        box.innerHTML = `<div class="w-full max-w-md aspect-square p-4">${o.svgHtml || ''}</div>`;
+      }
+      openModal($('lightboxModal'), $('lightboxModal'), opener);
+    }
+    function closeLightbox() { closeModal($('lightboxModal')); }
+    $('closeLightboxBtn').addEventListener('click', closeLightbox);
+    $('lightboxModal').addEventListener('click', (e) => { if (e.target.id === 'lightboxModal') closeLightbox(); });
+
+    window.addEventListener('storage', (e) => {
+      if (e.key === KEYS.bookings) { bookings = loadState(KEYS.bookings, DEFAULT_BOOKINGS); renderSlots(); if (isAdminView) renderAdmin(); else refreshAdminBits(); }
+      if (e.key === KEYS.blocked) { blockedDates = loadState(KEYS.blocked, DEFAULT_BLOCKED); checkDate(); renderBlockedHint(); if (isAdminView) renderAdmin(); else refreshAdminBits(); }
+    });
+
+    renderStyleFilters(); renderArtists(); renderAll(); refreshAdminBits(); goToStep(1);
+  })();
+  </script>
+</body>
+</html>
