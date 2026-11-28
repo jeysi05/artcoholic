@@ -10,29 +10,1793 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Hanken+Grotesk:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
 
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            ink: '#0F0E0D', ink2: '#1A1816', ink3: '#26231F',
-            bone: '#ECE5D4', bone2: '#E0D7C1',
-            flare: '#D5381F', flarelt: '#F0664B',
-            sage: '#3F8767', mute: '#A59D8D', mutedk: '#5C5648',
-          },
-          fontFamily: {
-            display: ['"Big Shoulders Display"', 'Impact', 'sans-serif'],
-            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
-            sans: ['"Hanken Grotesk"', 'system-ui', 'sans-serif'],
-            mono: ['"JetBrains Mono"', 'monospace'],
-          },
-        },
-      },
-    };
-  </script>
+  <!-- Static styles bundled below; no runtime CSS dependency. -->
+  <style id="utility-css">/*! tailwindcss v4.1.10 | MIT License | https://tailwindcss.com */
+@layer properties;
+:root, :host {
+  --font-sans: "DM Sans",Arial,sans-serif;
+  --font-serif: "Instrument Serif",Georgia,serif;
+  --font-mono: "DM Sans",Arial,sans-serif;
+  --spacing: 0.25rem;
+  --container-sm: 24rem;
+  --container-md: 28rem;
+  --container-xl: 36rem;
+  --container-3xl: 48rem;
+  --container-4xl: 56rem;
+  --text-xs: 0.75rem;
+  --text-xs--line-height: calc(1 / 0.75);
+  --text-sm: 0.875rem;
+  --text-sm--line-height: calc(1.25 / 0.875);
+  --text-lg: 1.125rem;
+  --text-lg--line-height: calc(1.75 / 1.125);
+  --text-xl: 1.25rem;
+  --text-xl--line-height: calc(1.75 / 1.25);
+  --text-2xl: 1.5rem;
+  --text-2xl--line-height: calc(2 / 1.5);
+  --text-3xl: 1.875rem;
+  --text-3xl--line-height: calc(2.25 / 1.875);
+  --text-4xl: 2.25rem;
+  --text-4xl--line-height: calc(2.5 / 2.25);
+  --text-5xl: 3rem;
+  --text-5xl--line-height: 1;
+  --text-6xl: 3.75rem;
+  --text-6xl--line-height: 1;
+  --text-7xl: 4.5rem;
+  --text-7xl--line-height: 1;
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-black: 900;
+  --tracking-wide: 0.025em;
+  --tracking-wider: 0.05em;
+  --tracking-widest: 0.1em;
+  --leading-snug: 1.375;
+  --leading-relaxed: 1.625;
+  --blur-sm: 8px;
+  --default-transition-duration: 150ms;
+  --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  --default-font-family: var(--font-sans);
+  --default-mono-font-family: var(--font-mono);
+  --color-ink: #181715;
+  --color-ink2: #211f1c;
+  --color-ink3: #2d2925;
+  --color-bone: #f3efe7;
+  --color-bone2: #e6ddd0;
+  --color-flare: #914d43;
+  --color-flarelt: #c59a87;
+  --color-sage: #47755e;
+  --color-mute: #b5ab9d;
+  --color-mutedk: #665b50;
+  --font-display: "Instrument Serif",Georgia,serif;
+}
+*, ::after, ::before, ::backdrop, ::file-selector-button {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: 0 solid;
+}
+html, :host {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  tab-size: 4;
+  font-family: var(--default-font-family, ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji');
+  font-feature-settings: var(--default-font-feature-settings, normal);
+  font-variation-settings: var(--default-font-variation-settings, normal);
+  -webkit-tap-highlight-color: transparent;
+}
+hr {
+  height: 0;
+  color: inherit;
+  border-top-width: 1px;
+}
+abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+  text-decoration: underline dotted;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+a {
+  color: inherit;
+  -webkit-text-decoration: inherit;
+  text-decoration: inherit;
+}
+b, strong {
+  font-weight: bolder;
+}
+code, kbd, samp, pre {
+  font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace);
+  font-feature-settings: var(--default-mono-font-feature-settings, normal);
+  font-variation-settings: var(--default-mono-font-variation-settings, normal);
+  font-size: 1em;
+}
+small {
+  font-size: 80%;
+}
+sub, sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+sub {
+  bottom: -0.25em;
+}
+sup {
+  top: -0.5em;
+}
+table {
+  text-indent: 0;
+  border-color: inherit;
+  border-collapse: collapse;
+}
+:-moz-focusring {
+  outline: auto;
+}
+progress {
+  vertical-align: baseline;
+}
+summary {
+  display: list-item;
+}
+ol, ul, menu {
+  list-style: none;
+}
+img, svg, video, canvas, audio, iframe, embed, object {
+  display: block;
+  vertical-align: middle;
+}
+img, video {
+  max-width: 100%;
+  height: auto;
+}
+button, input, select, optgroup, textarea, ::file-selector-button {
+  font: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  border-radius: 0;
+  background-color: transparent;
+  opacity: 1;
+}
+:where(select:is([multiple], [size])) optgroup {
+  font-weight: bolder;
+}
+:where(select:is([multiple], [size])) optgroup option {
+  padding-inline-start: 20px;
+}
+::file-selector-button {
+  margin-inline-end: 4px;
+}
+::placeholder {
+  opacity: 1;
+}
+@supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+  ::placeholder {
+    color: currentcolor;
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, currentcolor 50%, transparent);
+    }
+  }
+}
+textarea {
+  resize: vertical;
+}
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+::-webkit-date-and-time-value {
+  min-height: 1lh;
+  text-align: inherit;
+}
+::-webkit-datetime-edit {
+  display: inline-flex;
+}
+::-webkit-datetime-edit-fields-wrapper {
+  padding: 0;
+}
+::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+  padding-block: 0;
+}
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+button, input:where([type='button'], [type='reset'], [type='submit']), ::file-selector-button {
+  appearance: button;
+}
+::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+  height: auto;
+}
+[hidden]:where(:not([hidden='until-found'])) {
+  display: none !important;
+}
+.pointer-events-auto {
+  pointer-events: auto;
+}
+.pointer-events-none {
+  pointer-events: none;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+.absolute {
+  position: absolute;
+}
+.fixed {
+  position: fixed;
+}
+.relative {
+  position: relative;
+}
+.sticky {
+  position: sticky;
+}
+.inset-0 {
+  inset: calc(var(--spacing) * 0);
+}
+.top-0 {
+  top: calc(var(--spacing) * 0);
+}
+.top-1\.5 {
+  top: calc(var(--spacing) * 1.5);
+}
+.right-0 {
+  right: calc(var(--spacing) * 0);
+}
+.right-5 {
+  right: calc(var(--spacing) * 5);
+}
+.bottom-5 {
+  bottom: calc(var(--spacing) * 5);
+}
+.left-0 {
+  left: calc(var(--spacing) * 0);
+}
+.left-1\.5 {
+  left: calc(var(--spacing) * 1.5);
+}
+.z-50 {
+  z-index: 50;
+}
+.z-\[70\] {
+  z-index: 70;
+}
+.z-\[75\] {
+  z-index: 75;
+}
+.z-\[85\] {
+  z-index: 85;
+}
+.z-\[90\] {
+  z-index: 90;
+}
+.col-span-2 {
+  grid-column: span 2 / span 2;
+}
+.col-span-3 {
+  grid-column: span 3 / span 3;
+}
+.col-span-10 {
+  grid-column: span 10 / span 10;
+}
+.col-span-12 {
+  grid-column: span 12 / span 12;
+}
+.mx-auto {
+  margin-inline: auto;
+}
+.my-8 {
+  margin-block: calc(var(--spacing) * 8);
+}
+.mt-0\.5 {
+  margin-top: calc(var(--spacing) * 0.5);
+}
+.mt-1 {
+  margin-top: calc(var(--spacing) * 1);
+}
+.mt-2 {
+  margin-top: calc(var(--spacing) * 2);
+}
+.mt-3 {
+  margin-top: calc(var(--spacing) * 3);
+}
+.mt-4 {
+  margin-top: calc(var(--spacing) * 4);
+}
+.mt-5 {
+  margin-top: calc(var(--spacing) * 5);
+}
+.mt-10 {
+  margin-top: calc(var(--spacing) * 10);
+}
+.mt-16 {
+  margin-top: calc(var(--spacing) * 16);
+}
+.\!mb-0 {
+  margin-bottom: calc(var(--spacing) * 0) !important;
+}
+.-mb-\[2\.2vw\] {
+  margin-bottom: calc(2.2vw * -1);
+}
+.mb-1\.5 {
+  margin-bottom: calc(var(--spacing) * 1.5);
+}
+.mb-2 {
+  margin-bottom: calc(var(--spacing) * 2);
+}
+.mb-3 {
+  margin-bottom: calc(var(--spacing) * 3);
+}
+.mb-4 {
+  margin-bottom: calc(var(--spacing) * 4);
+}
+.mb-6 {
+  margin-bottom: calc(var(--spacing) * 6);
+}
+.mb-8 {
+  margin-bottom: calc(var(--spacing) * 8);
+}
+.mb-10 {
+  margin-bottom: calc(var(--spacing) * 10);
+}
+.mb-12 {
+  margin-bottom: calc(var(--spacing) * 12);
+}
+.block {
+  display: block;
+}
+.flex {
+  display: flex;
+}
+.grid {
+  display: grid;
+}
+.hidden {
+  display: none;
+}
+.inline-block {
+  display: inline-block;
+}
+.inline-flex {
+  display: inline-flex;
+}
+.table {
+  display: table;
+}
+.aspect-\[4\/3\] {
+  aspect-ratio: 4/3;
+}
+.aspect-\[4\/5\] {
+  aspect-ratio: 4/5;
+}
+.aspect-square {
+  aspect-ratio: 1 / 1;
+}
+.h-5 {
+  height: calc(var(--spacing) * 5);
+}
+.h-14 {
+  height: calc(var(--spacing) * 14);
+}
+.h-20 {
+  height: calc(var(--spacing) * 20);
+}
+.h-24 {
+  height: calc(var(--spacing) * 24);
+}
+.h-\[3px\] {
+  height: 3px;
+}
+.h-auto {
+  height: auto;
+}
+.h-fit {
+  height: fit-content;
+}
+.h-full {
+  height: 100%;
+}
+.max-h-\[68vh\] {
+  max-height: 68vh;
+}
+.max-h-\[70vh\] {
+  max-height: 70vh;
+}
+.min-h-\[260px\] {
+  min-height: 260px;
+}
+.min-h-\[calc\(100vh-4rem\)\] {
+  min-height: calc(100vh - 4rem);
+}
+.w-0 {
+  width: calc(var(--spacing) * 0);
+}
+.w-5 {
+  width: calc(var(--spacing) * 5);
+}
+.w-14 {
+  width: calc(var(--spacing) * 14);
+}
+.w-20 {
+  width: calc(var(--spacing) * 20);
+}
+.w-\[calc\(100vw-2\.5rem\)\] {
+  width: calc(100vw - 2.5rem);
+}
+.w-auto {
+  width: auto;
+}
+.w-fit {
+  width: fit-content;
+}
+.w-full {
+  width: 100%;
+}
+.max-w-3xl {
+  max-width: var(--container-3xl);
+}
+.max-w-4xl {
+  max-width: var(--container-4xl);
+}
+.max-w-\[88rem\] {
+  max-width: 88rem;
+}
+.max-w-md {
+  max-width: var(--container-md);
+}
+.max-w-sm {
+  max-width: var(--container-sm);
+}
+.max-w-xl {
+  max-width: var(--container-xl);
+}
+.min-w-0 {
+  min-width: calc(var(--spacing) * 0);
+}
+.min-w-\[760px\] {
+  min-width: 760px;
+}
+.flex-1 {
+  flex: 1;
+}
+.shrink-0 {
+  flex-shrink: 0;
+}
+.border-collapse {
+  border-collapse: collapse;
+}
+.transform {
+  transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
+}
+.cursor-pointer {
+  cursor: pointer;
+}
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+.grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.grid-cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.grid-cols-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.grid-cols-12 {
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+}
+.flex-col {
+  flex-direction: column;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.items-baseline {
+  align-items: baseline;
+}
+.items-center {
+  align-items: center;
+}
+.items-end {
+  align-items: flex-end;
+}
+.items-start {
+  align-items: flex-start;
+}
+.justify-between {
+  justify-content: space-between;
+}
+.justify-center {
+  justify-content: center;
+}
+.justify-end {
+  justify-content: flex-end;
+}
+.gap-1 {
+  gap: calc(var(--spacing) * 1);
+}
+.gap-1\.5 {
+  gap: calc(var(--spacing) * 1.5);
+}
+.gap-2 {
+  gap: calc(var(--spacing) * 2);
+}
+.gap-2\.5 {
+  gap: calc(var(--spacing) * 2.5);
+}
+.gap-3 {
+  gap: calc(var(--spacing) * 3);
+}
+.gap-4 {
+  gap: calc(var(--spacing) * 4);
+}
+.gap-6 {
+  gap: calc(var(--spacing) * 6);
+}
+.gap-8 {
+  gap: calc(var(--spacing) * 8);
+}
+.gap-9 {
+  gap: calc(var(--spacing) * 9);
+}
+.gap-10 {
+  gap: calc(var(--spacing) * 10);
+}
+.space-y-1 {
+  :where(& > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 1) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 1) * calc(1 - var(--tw-space-y-reverse)));
+  }
+}
+.space-y-1\.5 {
+  :where(& > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 1.5) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 1.5) * calc(1 - var(--tw-space-y-reverse)));
+  }
+}
+.space-y-2 {
+  :where(& > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 2) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 2) * calc(1 - var(--tw-space-y-reverse)));
+  }
+}
+.space-y-3 {
+  :where(& > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 3) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 3) * calc(1 - var(--tw-space-y-reverse)));
+  }
+}
+.space-y-4 {
+  :where(& > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 4) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 4) * calc(1 - var(--tw-space-y-reverse)));
+  }
+}
+.space-y-5 {
+  :where(& > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 5) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 5) * calc(1 - var(--tw-space-y-reverse)));
+  }
+}
+.space-y-6 {
+  :where(& > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 6) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 6) * calc(1 - var(--tw-space-y-reverse)));
+  }
+}
+.space-y-8 {
+  :where(& > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 8) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 8) * calc(1 - var(--tw-space-y-reverse)));
+  }
+}
+.space-y-9 {
+  :where(& > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 9) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 9) * calc(1 - var(--tw-space-y-reverse)));
+  }
+}
+.space-y-10 {
+  :where(& > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 10) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 10) * calc(1 - var(--tw-space-y-reverse)));
+  }
+}
+.space-y-14 {
+  :where(& > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 14) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 14) * calc(1 - var(--tw-space-y-reverse)));
+  }
+}
+.gap-x-6 {
+  column-gap: calc(var(--spacing) * 6);
+}
+.gap-y-2 {
+  row-gap: calc(var(--spacing) * 2);
+}
+.divide-y {
+  :where(& > :not(:last-child)) {
+    --tw-divide-y-reverse: 0;
+    border-bottom-style: var(--tw-border-style);
+    border-top-style: var(--tw-border-style);
+    border-top-width: calc(1px * var(--tw-divide-y-reverse));
+    border-bottom-width: calc(1px * calc(1 - var(--tw-divide-y-reverse)));
+  }
+}
+.divide-bone\/10 {
+  :where(& > :not(:last-child)) {
+    border-color: color-mix(in srgb, #f3efe7 10%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-bone) 10%, transparent);
+    }
+  }
+}
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.overflow-hidden {
+  overflow: hidden;
+}
+.overflow-x-auto {
+  overflow-x: auto;
+}
+.overflow-y-auto {
+  overflow-y: auto;
+}
+.scroll-smooth {
+  scroll-behavior: smooth;
+}
+.rounded-full {
+  border-radius: calc(infinity * 1px);
+}
+.border {
+  border-style: var(--tw-border-style);
+  border-width: 1px;
+}
+.border-y {
+  border-block-style: var(--tw-border-style);
+  border-block-width: 1px;
+}
+.border-t {
+  border-top-style: var(--tw-border-style);
+  border-top-width: 1px;
+}
+.border-t-2 {
+  border-top-style: var(--tw-border-style);
+  border-top-width: 2px;
+}
+.border-b {
+  border-bottom-style: var(--tw-border-style);
+  border-bottom-width: 1px;
+}
+.border-l {
+  border-left-style: var(--tw-border-style);
+  border-left-width: 1px;
+}
+.border-dashed {
+  --tw-border-style: dashed;
+  border-style: dashed;
+}
+.border-bone {
+  border-color: var(--color-bone);
+}
+.border-bone\/25 {
+  border-color: color-mix(in srgb, #f3efe7 25%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-bone) 25%, transparent);
+  }
+}
+.border-bone\/30 {
+  border-color: color-mix(in srgb, #f3efe7 30%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-bone) 30%, transparent);
+  }
+}
+.border-bone\/40 {
+  border-color: color-mix(in srgb, #f3efe7 40%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-bone) 40%, transparent);
+  }
+}
+.border-bone\/50 {
+  border-color: color-mix(in srgb, #f3efe7 50%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-bone) 50%, transparent);
+  }
+}
+.border-flare {
+  border-color: var(--color-flare);
+}
+.border-flare\/35 {
+  border-color: color-mix(in srgb, #914d43 35%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-flare) 35%, transparent);
+  }
+}
+.border-flare\/50 {
+  border-color: color-mix(in srgb, #914d43 50%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-flare) 50%, transparent);
+  }
+}
+.border-flare\/60 {
+  border-color: color-mix(in srgb, #914d43 60%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-flare) 60%, transparent);
+  }
+}
+.border-flarelt {
+  border-color: var(--color-flarelt);
+}
+.border-ink\/70 {
+  border-color: color-mix(in srgb, #181715 70%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    border-color: color-mix(in oklab, var(--color-ink) 70%, transparent);
+  }
+}
+.border-sage {
+  border-color: var(--color-sage);
+}
+.border-transparent {
+  border-color: transparent;
+}
+.bg-bone {
+  background-color: var(--color-bone);
+}
+.bg-bone\/10 {
+  background-color: color-mix(in srgb, #f3efe7 10%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--color-bone) 10%, transparent);
+  }
+}
+.bg-bone2 {
+  background-color: var(--color-bone2);
+}
+.bg-flare {
+  background-color: var(--color-flare);
+}
+.bg-flare\/10 {
+  background-color: color-mix(in srgb, #914d43 10%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--color-flare) 10%, transparent);
+  }
+}
+.bg-flare\/15 {
+  background-color: color-mix(in srgb, #914d43 15%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--color-flare) 15%, transparent);
+  }
+}
+.bg-ink {
+  background-color: var(--color-ink);
+}
+.bg-ink\/80 {
+  background-color: color-mix(in srgb, #181715 80%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--color-ink) 80%, transparent);
+  }
+}
+.bg-ink\/92 {
+  background-color: color-mix(in srgb, #181715 92%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--color-ink) 92%, transparent);
+  }
+}
+.bg-ink2 {
+  background-color: var(--color-ink2);
+}
+.bg-sage {
+  background-color: var(--color-sage);
+}
+.bg-sage\/15 {
+  background-color: color-mix(in srgb, #47755e 15%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    background-color: color-mix(in oklab, var(--color-sage) 15%, transparent);
+  }
+}
+.object-contain {
+  object-fit: contain;
+}
+.object-cover {
+  object-fit: cover;
+}
+.p-2 {
+  padding: calc(var(--spacing) * 2);
+}
+.p-2\.5 {
+  padding: calc(var(--spacing) * 2.5);
+}
+.p-3 {
+  padding: calc(var(--spacing) * 3);
+}
+.p-3\.5 {
+  padding: calc(var(--spacing) * 3.5);
+}
+.p-4 {
+  padding: calc(var(--spacing) * 4);
+}
+.p-5 {
+  padding: calc(var(--spacing) * 5);
+}
+.p-6 {
+  padding: calc(var(--spacing) * 6);
+}
+.p-8 {
+  padding: calc(var(--spacing) * 8);
+}
+.\!px-3\.5 {
+  padding-inline: calc(var(--spacing) * 3.5) !important;
+}
+.px-1\.5 {
+  padding-inline: calc(var(--spacing) * 1.5);
+}
+.px-2 {
+  padding-inline: calc(var(--spacing) * 2);
+}
+.px-2\.5 {
+  padding-inline: calc(var(--spacing) * 2.5);
+}
+.px-3 {
+  padding-inline: calc(var(--spacing) * 3);
+}
+.px-4 {
+  padding-inline: calc(var(--spacing) * 4);
+}
+.px-5 {
+  padding-inline: calc(var(--spacing) * 5);
+}
+.px-6 {
+  padding-inline: calc(var(--spacing) * 6);
+}
+.px-8 {
+  padding-inline: calc(var(--spacing) * 8);
+}
+.\!py-1\.5 {
+  padding-block: calc(var(--spacing) * 1.5) !important;
+}
+.\!py-2 {
+  padding-block: calc(var(--spacing) * 2) !important;
+}
+.py-0\.5 {
+  padding-block: calc(var(--spacing) * 0.5);
+}
+.py-1 {
+  padding-block: calc(var(--spacing) * 1);
+}
+.py-1\.5 {
+  padding-block: calc(var(--spacing) * 1.5);
+}
+.py-2 {
+  padding-block: calc(var(--spacing) * 2);
+}
+.py-2\.5 {
+  padding-block: calc(var(--spacing) * 2.5);
+}
+.py-3 {
+  padding-block: calc(var(--spacing) * 3);
+}
+.py-3\.5 {
+  padding-block: calc(var(--spacing) * 3.5);
+}
+.py-4 {
+  padding-block: calc(var(--spacing) * 4);
+}
+.py-6 {
+  padding-block: calc(var(--spacing) * 6);
+}
+.py-10 {
+  padding-block: calc(var(--spacing) * 10);
+}
+.py-12 {
+  padding-block: calc(var(--spacing) * 12);
+}
+.py-20 {
+  padding-block: calc(var(--spacing) * 20);
+}
+.pt-0\.5 {
+  padding-top: calc(var(--spacing) * 0.5);
+}
+.pt-1 {
+  padding-top: calc(var(--spacing) * 1);
+}
+.pt-2 {
+  padding-top: calc(var(--spacing) * 2);
+}
+.pt-4 {
+  padding-top: calc(var(--spacing) * 4);
+}
+.pt-6 {
+  padding-top: calc(var(--spacing) * 6);
+}
+.pt-14 {
+  padding-top: calc(var(--spacing) * 14);
+}
+.pr-2 {
+  padding-right: calc(var(--spacing) * 2);
+}
+.pb-2 {
+  padding-bottom: calc(var(--spacing) * 2);
+}
+.pb-4 {
+  padding-bottom: calc(var(--spacing) * 4);
+}
+.pb-6 {
+  padding-bottom: calc(var(--spacing) * 6);
+}
+.pb-8 {
+  padding-bottom: calc(var(--spacing) * 8);
+}
+.pb-10 {
+  padding-bottom: calc(var(--spacing) * 10);
+}
+.text-center {
+  text-align: center;
+}
+.text-left {
+  text-align: left;
+}
+.text-right {
+  text-align: right;
+}
+.font-display {
+  font-family: var(--font-display);
+}
+.font-mono {
+  font-family: var(--font-mono);
+}
+.font-serif {
+  font-family: var(--font-serif);
+}
+.text-2xl {
+  font-size: var(--text-2xl);
+  line-height: var(--tw-leading, var(--text-2xl--line-height));
+}
+.text-3xl {
+  font-size: var(--text-3xl);
+  line-height: var(--tw-leading, var(--text-3xl--line-height));
+}
+.text-4xl {
+  font-size: var(--text-4xl);
+  line-height: var(--tw-leading, var(--text-4xl--line-height));
+}
+.text-5xl {
+  font-size: var(--text-5xl);
+  line-height: var(--tw-leading, var(--text-5xl--line-height));
+}
+.text-6xl {
+  font-size: var(--text-6xl);
+  line-height: var(--tw-leading, var(--text-6xl--line-height));
+}
+.text-lg {
+  font-size: var(--text-lg);
+  line-height: var(--tw-leading, var(--text-lg--line-height));
+}
+.text-sm {
+  font-size: var(--text-sm);
+  line-height: var(--tw-leading, var(--text-sm--line-height));
+}
+.text-xl {
+  font-size: var(--text-xl);
+  line-height: var(--tw-leading, var(--text-xl--line-height));
+}
+.text-xs {
+  font-size: var(--text-xs);
+  line-height: var(--tw-leading, var(--text-xs--line-height));
+}
+.text-\[6rem\] {
+  font-size: 6rem;
+}
+.text-\[9px\] {
+  font-size: 9px;
+}
+.text-\[10px\] {
+  font-size: 10px;
+}
+.text-\[11px\] {
+  font-size: 11px;
+}
+.text-\[clamp\(3rem\,9vw\,8rem\)\] {
+  font-size: clamp(3rem, 9vw, 8rem);
+}
+.leading-\[\.86\] {
+  --tw-leading: .86;
+  line-height: .86;
+}
+.leading-\[1\.02\] {
+  --tw-leading: 1.02;
+  line-height: 1.02;
+}
+.leading-none {
+  --tw-leading: 1;
+  line-height: 1;
+}
+.leading-relaxed {
+  --tw-leading: var(--leading-relaxed);
+  line-height: var(--leading-relaxed);
+}
+.leading-snug {
+  --tw-leading: var(--leading-snug);
+  line-height: var(--leading-snug);
+}
+.font-black {
+  --tw-font-weight: var(--font-weight-black);
+  font-weight: var(--font-weight-black);
+}
+.font-light {
+  --tw-font-weight: var(--font-weight-light);
+  font-weight: var(--font-weight-light);
+}
+.font-medium {
+  --tw-font-weight: var(--font-weight-medium);
+  font-weight: var(--font-weight-medium);
+}
+.font-normal {
+  --tw-font-weight: var(--font-weight-normal);
+  font-weight: var(--font-weight-normal);
+}
+.tracking-\[\.2em\] {
+  --tw-tracking: .2em;
+  letter-spacing: .2em;
+}
+.tracking-\[\.15em\] {
+  --tw-tracking: .15em;
+  letter-spacing: .15em;
+}
+.tracking-\[\.18em\] {
+  --tw-tracking: .18em;
+  letter-spacing: .18em;
+}
+.tracking-\[\.22em\] {
+  --tw-tracking: .22em;
+  letter-spacing: .22em;
+}
+.tracking-wide {
+  --tw-tracking: var(--tracking-wide);
+  letter-spacing: var(--tracking-wide);
+}
+.tracking-wider {
+  --tw-tracking: var(--tracking-wider);
+  letter-spacing: var(--tracking-wider);
+}
+.tracking-widest {
+  --tw-tracking: var(--tracking-widest);
+  letter-spacing: var(--tracking-widest);
+}
+.break-all {
+  word-break: break-all;
+}
+.whitespace-nowrap {
+  white-space: nowrap;
+}
+.whitespace-pre-wrap {
+  white-space: pre-wrap;
+}
+.text-\[\#5DB28F\] {
+  color: #5DB28F;
+}
+.text-bone {
+  color: var(--color-bone);
+}
+.text-bone\/80 {
+  color: color-mix(in srgb, #f3efe7 80%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    color: color-mix(in oklab, var(--color-bone) 80%, transparent);
+  }
+}
+.text-bone\/\[\.07\] {
+  color: color-mix(in srgb, #f3efe7 7.000000000000001%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    color: color-mix(in oklab, var(--color-bone) 7.000000000000001%, transparent);
+  }
+}
+.text-flare {
+  color: var(--color-flare);
+}
+.text-flarelt {
+  color: var(--color-flarelt);
+}
+.text-ink {
+  color: var(--color-ink);
+}
+.text-ink\/80 {
+  color: color-mix(in srgb, #181715 80%, transparent);
+  @supports (color: color-mix(in lab, red, red)) {
+    color: color-mix(in oklab, var(--color-ink) 80%, transparent);
+  }
+}
+.text-mute {
+  color: var(--color-mute);
+}
+.text-mutedk {
+  color: var(--color-mutedk);
+}
+.text-sage {
+  color: var(--color-sage);
+}
+.normal-case {
+  text-transform: none;
+}
+.uppercase {
+  text-transform: uppercase;
+}
+.italic {
+  font-style: italic;
+}
+.shadow-xl {
+  --tw-shadow: 0 20px 25px -5px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 8px 10px -6px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.ring {
+  --tw-ring-shadow: var(--tw-ring-inset,) 0 0 0 calc(1px + var(--tw-ring-offset-width)) var(--tw-ring-color, currentcolor);
+  box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.filter {
+  filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+}
+.backdrop-blur {
+  --tw-backdrop-blur: blur(8px);
+  -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+  backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+}
+.backdrop-blur-sm {
+  --tw-backdrop-blur: blur(var(--blur-sm));
+  -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+  backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+}
+.transition-colors {
+  transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+}
+.transition-opacity {
+  transition-property: opacity;
+  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+  transition-duration: var(--tw-duration, var(--default-transition-duration));
+}
+.duration-300 {
+  --tw-duration: 300ms;
+  transition-duration: 300ms;
+}
+.select-none {
+  -webkit-user-select: none;
+  user-select: none;
+}
+.group-hover\:text-flarelt {
+  &:is(:where(.group):hover *) {
+    @media (hover: hover) {
+      color: var(--color-flarelt);
+    }
+  }
+}
+.selection\:bg-flare {
+  & *::selection {
+    background-color: var(--color-flare);
+  }
+  &::selection {
+    background-color: var(--color-flare);
+  }
+}
+.selection\:text-bone {
+  & *::selection {
+    color: var(--color-bone);
+  }
+  &::selection {
+    color: var(--color-bone);
+  }
+}
+.hover\:border-bone {
+  &:hover {
+    @media (hover: hover) {
+      border-color: var(--color-bone);
+    }
+  }
+}
+.hover\:border-flare {
+  &:hover {
+    @media (hover: hover) {
+      border-color: var(--color-flare);
+    }
+  }
+}
+.hover\:border-flarelt {
+  &:hover {
+    @media (hover: hover) {
+      border-color: var(--color-flarelt);
+    }
+  }
+}
+.hover\:bg-bone\/10 {
+  &:hover {
+    @media (hover: hover) {
+      background-color: color-mix(in srgb, #f3efe7 10%, transparent);
+      @supports (color: color-mix(in lab, red, red)) {
+        background-color: color-mix(in oklab, var(--color-bone) 10%, transparent);
+      }
+    }
+  }
+}
+.hover\:bg-flare {
+  &:hover {
+    @media (hover: hover) {
+      background-color: var(--color-flare);
+    }
+  }
+}
+.hover\:bg-flare\/20 {
+  &:hover {
+    @media (hover: hover) {
+      background-color: color-mix(in srgb, #914d43 20%, transparent);
+      @supports (color: color-mix(in lab, red, red)) {
+        background-color: color-mix(in oklab, var(--color-flare) 20%, transparent);
+      }
+    }
+  }
+}
+.hover\:bg-flarelt {
+  &:hover {
+    @media (hover: hover) {
+      background-color: var(--color-flarelt);
+    }
+  }
+}
+.hover\:bg-ink3 {
+  &:hover {
+    @media (hover: hover) {
+      background-color: var(--color-ink3);
+    }
+  }
+}
+.hover\:text-bone {
+  &:hover {
+    @media (hover: hover) {
+      color: var(--color-bone);
+    }
+  }
+}
+.hover\:underline {
+  &:hover {
+    @media (hover: hover) {
+      text-decoration-line: underline;
+    }
+  }
+}
+.hover\:brightness-110 {
+  &:hover {
+    @media (hover: hover) {
+      --tw-brightness: brightness(110%);
+      filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+    }
+  }
+}
+.sm\:col-span-1 {
+  @media (width >= 40rem) {
+    grid-column: span 1 / span 1;
+  }
+}
+.sm\:col-span-2 {
+  @media (width >= 40rem) {
+    grid-column: span 2 / span 2;
+  }
+}
+.sm\:col-span-4 {
+  @media (width >= 40rem) {
+    grid-column: span 4 / span 4;
+  }
+}
+.sm\:col-span-6 {
+  @media (width >= 40rem) {
+    grid-column: span 6 / span 6;
+  }
+}
+.sm\:my-16 {
+  @media (width >= 40rem) {
+    margin-block: calc(var(--spacing) * 16);
+  }
+}
+.sm\:mt-24 {
+  @media (width >= 40rem) {
+    margin-top: calc(var(--spacing) * 24);
+  }
+}
+.sm\:block {
+  @media (width >= 40rem) {
+    display: block;
+  }
+}
+.sm\:flex {
+  @media (width >= 40rem) {
+    display: flex;
+  }
+}
+.sm\:w-auto {
+  @media (width >= 40rem) {
+    width: auto;
+  }
+}
+.sm\:flex-none {
+  @media (width >= 40rem) {
+    flex: none;
+  }
+}
+.sm\:grid-cols-2 {
+  @media (width >= 40rem) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.sm\:grid-cols-3 {
+  @media (width >= 40rem) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.sm\:grid-cols-4 {
+  @media (width >= 40rem) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+.sm\:flex-row {
+  @media (width >= 40rem) {
+    flex-direction: row;
+  }
+}
+.sm\:items-center {
+  @media (width >= 40rem) {
+    align-items: center;
+  }
+}
+.sm\:items-end {
+  @media (width >= 40rem) {
+    align-items: flex-end;
+  }
+}
+.sm\:gap-8 {
+  @media (width >= 40rem) {
+    gap: calc(var(--spacing) * 8);
+  }
+}
+.sm\:space-y-0 {
+  @media (width >= 40rem) {
+    :where(& > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 0) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 0) * calc(1 - var(--tw-space-y-reverse)));
+    }
+  }
+}
+.sm\:p-6 {
+  @media (width >= 40rem) {
+    padding: calc(var(--spacing) * 6);
+  }
+}
+.sm\:p-8 {
+  @media (width >= 40rem) {
+    padding: calc(var(--spacing) * 8);
+  }
+}
+.sm\:p-10 {
+  @media (width >= 40rem) {
+    padding: calc(var(--spacing) * 10);
+  }
+}
+.sm\:px-8 {
+  @media (width >= 40rem) {
+    padding-inline: calc(var(--spacing) * 8);
+  }
+}
+.sm\:py-8 {
+  @media (width >= 40rem) {
+    padding-block: calc(var(--spacing) * 8);
+  }
+}
+.sm\:py-14 {
+  @media (width >= 40rem) {
+    padding-block: calc(var(--spacing) * 14);
+  }
+}
+.sm\:py-28 {
+  @media (width >= 40rem) {
+    padding-block: calc(var(--spacing) * 28);
+  }
+}
+.sm\:py-32 {
+  @media (width >= 40rem) {
+    padding-block: calc(var(--spacing) * 32);
+  }
+}
+.sm\:text-5xl {
+  @media (width >= 40rem) {
+    font-size: var(--text-5xl);
+    line-height: var(--tw-leading, var(--text-5xl--line-height));
+  }
+}
+.sm\:text-6xl {
+  @media (width >= 40rem) {
+    font-size: var(--text-6xl);
+    line-height: var(--tw-leading, var(--text-6xl--line-height));
+  }
+}
+.sm\:text-sm {
+  @media (width >= 40rem) {
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+  }
+}
+.sm\:text-\[9\.5rem\] {
+  @media (width >= 40rem) {
+    font-size: 9.5rem;
+  }
+}
+.md\:col-span-3 {
+  @media (width >= 48rem) {
+    grid-column: span 3 / span 3;
+  }
+}
+.md\:col-span-4 {
+  @media (width >= 48rem) {
+    grid-column: span 4 / span 4;
+  }
+}
+.md\:col-span-5 {
+  @media (width >= 48rem) {
+    grid-column: span 5 / span 5;
+  }
+}
+.md\:flex {
+  @media (width >= 48rem) {
+    display: flex;
+  }
+}
+.md\:hidden {
+  @media (width >= 48rem) {
+    display: none;
+  }
+}
+.md\:grid-cols-2 {
+  @media (width >= 48rem) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.md\:grid-cols-12 {
+  @media (width >= 48rem) {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+}
+.lg\:sticky {
+  @media (width >= 64rem) {
+    position: sticky;
+  }
+}
+.lg\:top-24 {
+  @media (width >= 64rem) {
+    top: calc(var(--spacing) * 24);
+  }
+}
+.lg\:col-span-3 {
+  @media (width >= 64rem) {
+    grid-column: span 3 / span 3;
+  }
+}
+.lg\:col-span-4 {
+  @media (width >= 64rem) {
+    grid-column: span 4 / span 4;
+  }
+}
+.lg\:col-span-5 {
+  @media (width >= 64rem) {
+    grid-column: span 5 / span 5;
+  }
+}
+.lg\:col-span-7 {
+  @media (width >= 64rem) {
+    grid-column: span 7 / span 7;
+  }
+}
+.lg\:col-span-8 {
+  @media (width >= 64rem) {
+    grid-column: span 8 / span 8;
+  }
+}
+.lg\:grid-cols-12 {
+  @media (width >= 64rem) {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+  }
+}
+.lg\:gap-14 {
+  @media (width >= 64rem) {
+    gap: calc(var(--spacing) * 14);
+  }
+}
+.lg\:text-7xl {
+  @media (width >= 64rem) {
+    font-size: var(--text-7xl);
+    line-height: var(--tw-leading, var(--text-7xl--line-height));
+  }
+}
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-divide-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-rotate-x: initial;
+      --tw-rotate-y: initial;
+      --tw-rotate-z: initial;
+      --tw-skew-x: initial;
+      --tw-skew-y: initial;
+      --tw-space-y-reverse: 0;
+      --tw-divide-y-reverse: 0;
+      --tw-border-style: solid;
+      --tw-leading: initial;
+      --tw-font-weight: initial;
+      --tw-tracking: initial;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-color: initial;
+      --tw-shadow-alpha: 100%;
+      --tw-inset-shadow: 0 0 #0000;
+      --tw-inset-shadow-color: initial;
+      --tw-inset-shadow-alpha: 100%;
+      --tw-ring-color: initial;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-inset-ring-color: initial;
+      --tw-inset-ring-shadow: 0 0 #0000;
+      --tw-ring-inset: initial;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-blur: initial;
+      --tw-brightness: initial;
+      --tw-contrast: initial;
+      --tw-grayscale: initial;
+      --tw-hue-rotate: initial;
+      --tw-invert: initial;
+      --tw-opacity: initial;
+      --tw-saturate: initial;
+      --tw-sepia: initial;
+      --tw-drop-shadow: initial;
+      --tw-drop-shadow-color: initial;
+      --tw-drop-shadow-alpha: 100%;
+      --tw-drop-shadow-size: initial;
+      --tw-backdrop-blur: initial;
+      --tw-backdrop-brightness: initial;
+      --tw-backdrop-contrast: initial;
+      --tw-backdrop-grayscale: initial;
+      --tw-backdrop-hue-rotate: initial;
+      --tw-backdrop-invert: initial;
+      --tw-backdrop-opacity: initial;
+      --tw-backdrop-saturate: initial;
+      --tw-backdrop-sepia: initial;
+      --tw-duration: initial;
+    }
+  }
+}
+</style>
 
   <style>
     :root { color-scheme: dark; }
@@ -89,6 +1853,14 @@
     }
     ::-webkit-scrollbar { width:8px; height:8px; } ::-webkit-scrollbar-track { background:#0F0E0D; } ::-webkit-scrollbar-thumb { background:#2C2723; } ::-webkit-scrollbar-thumb:hover { background:#D5381F; }
   </style>
+  <style id="editorial-css">:root{--ink:#181715;--ivory:#f3efe7;--burgundy:#914d43;--gold:#b9a18b;--sans:'DM Sans',Arial,sans-serif;--serif:'Instrument Serif',Georgia,serif}
+html{scroll-padding-top:90px}body{background:var(--ink);color:var(--ivory);font-family:var(--sans);font-size:15px;line-height:1.6}.grain{display:none}#globalScrollBar{background:#b28373}.studio-header{background:#181715f5;color:var(--ivory);border-bottom:1px solid #ffffff19;backdrop-filter:blur(15px)}.nav-inner{max-width:1440px;margin:auto;min-height:84px;padding:0 clamp(20px,5vw,76px);display:flex;align-items:center;justify-content:space-between;gap:25px}.studio-logo{display:flex;align-items:center;gap:13px;white-space:nowrap}.logo-mark{font:italic 38px/.8 var(--serif);border:1px solid #a99986;width:40px;height:45px;display:grid;place-content:center;position:relative}.logo-mark span{position:absolute;bottom:6px;right:4px;color:#c18c78;font:18px/1 var(--serif)}.studio-logo strong{font-size:15px;font-weight:600;letter-spacing:.2em;display:block;line-height:1.2}.studio-logo small{display:block;font-size:8px;letter-spacing:.22em;margin-top:6px;color:#b4aa9b}.nav-inner nav{font-size:12px;letter-spacing:.045em}.nav-inner nav a:hover{color:#d1a292}.nav-actions{display:flex;align-items:center;gap:16px}.nav-book{border:1px solid #b6a28e;padding:11px 16px;font-size:12px;white-space:nowrap;display:flex;gap:20px;align-items:center;transition:background .2s}.nav-book:hover{background:#f3efe7;color:#181715}.admin-entry{font-size:10px;color:#b4aa9b;white-space:nowrap;cursor:pointer}.admin-entry:hover{color:#f3efe7}#navPendingBadge{margin-left:5px;color:#d9a999}.mobile-trigger{font-size:12px;cursor:pointer}.mobile-drawer{padding:12px 24px 20px;border-top:1px solid #ffffff20}.mobile-drawer a{padding:12px 0;border-bottom:1px solid #ffffff20}.admin-view .nav-book,.admin-view #publicNavLinks,.admin-view #mobileMenuBtn,.admin-view #mobileNavDrawer{display:none!important}
+.hero-editorial{background:#f3efe7;color:#211e1a;overflow:hidden}.hero-inner{max-width:1440px;margin:0 auto;padding:0 clamp(22px,5vw,76px)}.hero-top{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #28221e30;padding:19px 0;font-size:10px;text-transform:uppercase;letter-spacing:.19em;color:#72675c}.hero-dot{font-size:8px;color:#914d43;margin-left:6px}.hero-grid-new{display:grid;grid-template-columns:1.07fr .93fr;gap:clamp(32px,7vw,116px);align-items:center;padding:clamp(44px,6vw,88px) 0}.mini-label{display:flex;align-items:center;gap:10px;text-transform:uppercase;font-size:10px;letter-spacing:.18em;font-weight:600;color:#914d43}.mini-label>span{height:1px;width:25px;background:currentColor}.hero-copy-new h1{font:400 clamp(78px,9.5vw,144px)/.81 var(--serif);letter-spacing:-.045em;margin:30px 0}.hero-copy-new h1 em{font-weight:400;color:#914d43}.hero-copy-new p{font-size:17px;max-width:385px;line-height:1.7;color:#6b6259;margin-top:32px}.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:22px;margin-top:35px}.primary-cta{display:inline-flex;align-items:center;justify-content:space-between;gap:22px;background:#211e1a;color:#f3efe7;padding:16px 22px;min-height:54px;font-size:12px;font-weight:500;transition:background .2s}.primary-cta:hover{background:#914d43}.primary-cta span,.quiet-link span{font-size:17px}.quiet-link{font-size:12px;display:inline-flex;gap:12px;align-items:center;border-bottom:1px solid #9d9284;padding:8px 0}.quiet-link:hover{color:#914d43}.hero-plate{margin:0;min-width:0}.plate-frame{background:#e6ddd0;border:1px solid #b9a99a;position:relative;aspect-ratio:1/1.12;display:flex;flex-direction:column;justify-content:space-between;padding:23px;overflow:hidden;box-shadow:inset 0 0 0 8px #eee7db,inset 0 0 0 9px #b9a99a}.plate-frame:before{content:'';position:absolute;inset:45px 24px;border:1px solid #b9a99a70;pointer-events:none}.plate-frame svg{width:100%;height:auto;max-height:calc(100% - 50px);margin:0;position:relative}.plate-meta{display:flex;justify-content:space-between;gap:10px;color:#6e5d50;font-size:9px;font-weight:600;letter-spacing:.15em;position:relative}.plate-bottom{padding-top:8px}.hero-plate figcaption{display:flex;justify-content:space-between;gap:10px;font-size:10px;color:#756b60;padding-top:12px;letter-spacing:.06em}.hero-bottom{border-top:1px solid #28221e30;display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:25px;align-items:center;padding:22px 0 27px}.hero-bottom>div{display:flex;flex-direction:column;gap:4px}.hero-bottom span{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#8c7d6e}.hero-bottom strong{font-weight:500;font-size:13px}.down-arrow{display:grid;place-items:center;width:39px;height:39px;border:1px solid #ad9d8d;border-radius:50%;font-size:20px}.down-arrow:hover{background:#211e1a;color:#f3efe7}
+#artists,#book{background:#181715}#experience{background:#f3efe7}#artists>div,#experience>div,#book>div,footer>div,#adminDashboardView>div{max-width:1440px;padding-left:clamp(22px,5vw,76px);padding-right:clamp(22px,5vw,76px)}#artists h2,#experience h2,#book h2{font-family:var(--serif);font-weight:400;text-transform:none;letter-spacing:-.035em;font-size:clamp(58px,7.5vw,105px);line-height:.91}#artists h2 em,#experience h2 em{font-weight:400}.font-display{font-family:var(--serif)}.font-mono{font-family:var(--sans)}.lbl{font-family:var(--sans);font-size:10px;letter-spacing:.13em;color:#c59a87}.num-outline,.num-outline-lt{font:400 55px/1 var(--serif);color:#ad9881;-webkit-text-stroke:0}.artist-row{padding-top:24px;padding-bottom:24px}.artist-row .font-display{font-weight:400;text-transform:none;letter-spacing:-.025em;font-size:clamp(35px,4.4vw,64px)}.artist-row:hover{background:#ffffff04}.chip{border-color:#e9e1d52a;transition:background .2s,color .2s,border-color .2s}.chip[aria-pressed=true]{background:#e8e0d2;color:#211e1a;border-color:#e8e0d2}.chip:hover:not(:disabled){border-color:#bd9a86}.chip .chip-sub{line-height:1.45}.placeholder-art{position:relative;background:#e6ddd0}.placeholder-art>span{position:absolute;bottom:0;left:0;right:0;padding:6px 4px;background:#241f1bd9;color:#f3efe7;text-align:center;font-size:9px;letter-spacing:.07em}.placeholder-art svg{height:100%;width:100%}.work-thumb{transition:transform .25s}.work-thumb:hover{transform:translateY(-3px)}.work-thumb:has(.placeholder-art:not(.hidden))>span{display:none}.space-glyph{display:inline-block;font:400 62px/1 var(--serif);color:#914d43;margin-bottom:13px}.on-bone article h3{font:400 clamp(32px,4vw,56px)/.98 var(--serif);letter-spacing:-.02em}.on-bone article .num-outline{font-size:clamp(52px,6vw,85px)}#experience article .aspect-\[4\/3\]{border-color:#b9a99a;background:#e6ddd0;box-shadow:inset 0 0 0 8px #eee7db,inset 0 0 0 9px #b9a99a}.demo-note{color:#b5aa9c;font-size:12px;border-left:2px solid #b28373;padding:10px 15px;margin:0 0 25px;background:#ffffff06}.ticket{background:#e8e0d2;color:#211e1a;border:1px solid #c5b5a3;box-shadow:0 15px 65px #0003}.ticket:before,.ticket:after{display:none}.ticket .font-display{font-weight:400;text-transform:none;font-size:48px}.perf{border-top:1px solid #a99a865c}.fld{font-family:var(--sans);border-color:#f3efe74d}.fld:focus{border-color:#c59a87;box-shadow:0 1px 0 #c59a87}.step-pill{cursor:pointer}.step-pill[aria-current=step]{border-color:#c59a87!important}.footer-hero{position:relative;border-bottom:1px solid #ffffff24;padding:10px 0 44px;margin-bottom:35px}.footer-hero .mini-label{color:#c59a87}.footer-hero h2{font:400 clamp(54px,7vw,100px)/.88 var(--serif);letter-spacing:-.035em;margin-top:20px}.footer-hero h2 em{color:#c59a87;font-weight:400}.footer-contact{display:inline-block;margin-top:24px;font-size:14px;border-bottom:1px solid #b9a18b;padding:8px 0}.wordmark{font-family:var(--sans);font-size:clamp(42px,12.2vw,170px);font-weight:600;letter-spacing:.035em;line-height:.85}.reveal{opacity:1;transform:none}#adminWorkspace .font-display{font-weight:400;letter-spacing:-.02em}button:not(:disabled){cursor:pointer}.admin-entry:focus-visible,.nav-book:focus-visible{outline:2px solid #c59a87}.studio-header a:focus-visible,.primary-cta:focus-visible{outline:2px solid #c59a87}
+@media(max-width:1050px){.nav-inner{gap:18px}.nav-actions{gap:10px}.nav-inner nav{gap:20px}.hero-grid-new{gap:40px}.hero-copy-new h1{font-size:clamp(75px,10vw,110px)}.hero-actions{gap:13px}.studio-logo small{letter-spacing:.11em}}
+@media(max-width:767px){.nav-inner{min-height:70px;gap:10px}.studio-logo{gap:9px}.logo-mark{height:36px;width:32px;font-size:31px}.studio-logo strong{font-size:12px;letter-spacing:.13em}.studio-logo small{font-size:7px;letter-spacing:.07em}.nav-book{display:none}.admin-entry{font-size:9px}.nav-actions{gap:11px}.mobile-trigger{white-space:nowrap}.hero-top{font-size:8px;letter-spacing:.12em}.hero-grid-new{grid-template-columns:1fr;gap:34px;padding:40px 0 28px}.hero-copy-new h1{font-size:clamp(75px,16vw,115px);margin:22px 0}.hero-copy-new p{font-size:15px;margin-top:24px}.hero-actions{margin-top:24px}.plate-frame{aspect-ratio:1.12;max-height:420px;padding:18px}.plate-frame:before{inset:37px 19px}.hero-bottom{grid-template-columns:1fr 1fr;gap:17px;padding:18px 0 25px}.hero-bottom strong{font-size:12px}.down-arrow{justify-self:end}.hero-plate figcaption{font-size:9px}.artist-row .num-outline-lt{font-size:33px}.artist-row .font-display{font-size:37px}#artists h2,#experience h2,#book h2{font-size:clamp(55px,12vw,85px)}.ticket .font-display{font-size:40px}.footer-hero{padding-bottom:32px}.hero-top span:last-child{text-align:right}.plate-meta{font-size:8px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
 <body class="bg-ink text-bone selection:bg-flare selection:text-bone">
   <a href="#main" class="skip-link">Skip to content</a>
@@ -98,133 +1870,65 @@
   <div class="fixed top-0 left-0 right-0 h-[3px] z-[70] pointer-events-none" aria-hidden="true"><div id="globalScrollBar" class="h-full bg-flare w-0"></div></div>
   <div id="toastContainer" role="status" aria-live="polite" class="fixed bottom-5 right-5 z-[90] flex flex-col gap-2 max-w-sm w-[calc(100vw-2.5rem)] pointer-events-none"></div>
 
-  <!-- HEADER -->
-  <header class="sticky top-0 z-50 bg-ink/92 backdrop-blur border-b hl">
-    <div class="max-w-[88rem] mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-4">
-      <a href="#top" id="brandHomeLink" class="flex items-baseline gap-3">
-        <span class="font-display font-black text-2xl tracking-[.06em] leading-none">ARTCOHOLIC</span>
-        <span class="hidden sm:inline font-mono text-[10px] tracking-[.25em] text-mute">MAKATI · EST. STUDIO</span>
-      </a>
-      <nav id="publicNavLinks" aria-label="Primary" class="hidden md:flex items-center gap-9 text-sm">
-        <a href="#artists" class="link-u">Artists</a>
-        <a href="#experience" class="link-u">The Space</a>
-        <a href="#book" class="link-u">Book</a>
-      </nav>
-      <div class="flex items-center gap-2">
-        <button id="adminToggleBtn" type="button" class="inline-flex items-center gap-2 px-3 py-2 border hl hover:border-bone text-[11px] font-mono uppercase tracking-wider">
-          <span class="w-1.5 h-1.5 rounded-full bg-flare"></span>
-          <span id="adminToggleText">Studio Admin</span>
-          <span id="navPendingBadge" class="hidden px-1.5 bg-flare text-bone text-[10px]">0</span>
-        </button>
-        <button id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer" class="md:hidden p-2.5 border hl">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" d="M3.75 7.5h16.5M3.75 12h16.5m-16.5 4.5h16.5"/></svg>
-        </button>
-      </div>
+  <header class="sticky top-0 z-50 studio-header">
+    <div class="nav-inner">
+      <a href="#top" id="brandHomeLink" class="studio-logo"><span class="logo-mark" aria-hidden="true">A<span>.</span></span><span><strong>ARTCOHOLIC</strong><small>MAKATI · TATTOO ATELIER</small></span></a>
+      <nav id="publicNavLinks" aria-label="Primary" class="hidden md:flex items-center gap-9 text-sm"><a href="#artists">Artists</a><a href="#experience">The studio</a><a href="#book">Appointments</a></nav>
+      <div class="nav-actions"><a class="nav-book" href="#book">Book a session <span>↗</span></a><button id="adminToggleBtn" type="button" class="admin-entry" aria-label="Studio admin"><span id="adminToggleText">Studio Admin</span><span id="navPendingBadge" class="hidden">0</span></button><button id="mobileMenuBtn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNavDrawer" class="md:hidden mobile-trigger">Menu <span>☰</span></button></div>
     </div>
-    <div id="mobileNavDrawer" class="hidden md:hidden border-t hl bg-ink2 px-4 py-3">
-      <nav class="flex flex-col text-base" aria-label="Mobile">
-        <a href="#artists" class="mobile-nav-link py-3 border-b hl">Resident Artists</a>
-        <a href="#experience" class="mobile-nav-link py-3 border-b hl">The Space</a>
-        <a href="#book" class="mobile-nav-link py-3">Book a Slot</a>
-      </nav>
-    </div>
+    <div id="mobileNavDrawer" class="hidden md:hidden mobile-drawer"><nav class="flex flex-col" aria-label="Mobile"><a href="#artists" class="mobile-nav-link">Artists</a><a href="#experience" class="mobile-nav-link">The studio</a><a href="#book" class="mobile-nav-link">Appointments</a></nav></div>
   </header>
-
   <main id="main">
   <div id="publicSiteView">
 
-    <!-- HERO -->
-    <section id="top" class="on-bone bg-bone text-ink relative overflow-hidden">
-      <div class="max-w-[88rem] mx-auto px-4 sm:px-8 pt-6 sm:pt-8">
-        <div class="flex items-center justify-between font-mono text-[10px] sm:text-[11px] uppercase tracking-[.22em] text-mutedk pb-4 border-b hl-bone">
-          <span>Tattoo · Piercing · Gallery</span>
-          <span class="hidden sm:inline">Makati City, Metro Manila</span>
-          <span>Vol. 2026</span>
-        </div>
-
-        <h1 class="mt-6 sm:mt-10 relative">
-          <span class="wordmark block" aria-label="Artcoholic">ARTCOHOLIC</span>
-          <span class="font-serif italic text-flare text-[clamp(1.6rem,5.2vw,4.4rem)] leading-none block mt-3 sm:mt-5 sm:ml-[8vw]">Tattoo &amp; Piercing Studio</span>
-        </h1>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 mt-10 sm:mt-14 pb-14 sm:pb-20 items-end">
-          <div class="lg:col-span-5 order-2 lg:order-1 space-y-8">
-            <p class="text-lg sm:text-xl leading-snug max-w-md">
-              Custom tattoo craft, aseptic body piercing, and original Filipino art under one roof in Makati. See healed results before you commit, then lock your slot without a single DM.
-            </p>
-            <div class="flex flex-wrap items-center gap-6">
-              <a href="#book" class="inline-flex items-center gap-3 bg-ink text-bone px-7 py-4 text-sm font-medium tracking-wide hover:bg-flare transition-colors">
-                Lock your appointment
-                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25L21 12m0 0l-3.75 3.75M21 12H3"/></svg>
-              </a>
-              <a href="#artists" class="link-u text-sm py-2">Meet the four residents</a>
-            </div>
-            <dl class="grid grid-cols-3 gap-4 pt-6 border-t hl-bone text-sm">
-              <div><dt class="font-mono text-[10px] uppercase tracking-[.18em] text-mutedk">Open</dt><dd class="mt-1 font-medium">Tue to Sun<br/>11 AM to 9 PM</dd></div>
-              <div><dt class="font-mono text-[10px] uppercase tracking-[.18em] text-mutedk">Clients</dt><dd class="mt-1 font-medium">Local, OFW &amp; international</dd></div>
-              <div><dt class="font-mono text-[10px] uppercase tracking-[.18em] text-mutedk">Booking</dt><dd class="mt-1 font-medium">Online deposit, no DM loop</dd></div>
-            </dl>
+    <section id="top" class="on-bone hero-editorial">
+      <div class="hero-inner">
+        <div class="hero-top"><span>Independent tattoo atelier</span><span>Makati, Philippines <span class="hero-dot">●</span></span></div>
+        <div class="hero-grid-new">
+          <div class="hero-copy-new">
+            <div class="mini-label"><span></span> Made to be worn. Made to last.</div>
+            <h1>Art that<br>becomes <em>you.</em></h1>
+            <p>Custom tattooing, considered piercing and original Filipino art. An independent studio for the stories you choose to carry.</p>
+            <div class="hero-actions"><a href="#book" class="primary-cta">Request an appointment <span>↗</span></a><a href="#artists" class="quiet-link">Explore our artists <span>↓</span></a></div>
           </div>
-
-          <!-- Flash sheet -->
-          <div class="lg:col-span-7 order-1 lg:order-2 relative">
-            <div class="relative border border-ink/80 bg-bone2 p-4 sm:p-6">
-              <div class="flex justify-between font-mono text-[10px] uppercase tracking-[.2em] text-mutedk">
-                <span>Flash sheet 01 · Dagger &amp; Bloom</span>
-                <span id="heroScrollPct" class="text-flare">Ink 00%</span>
-              </div>
-              <svg id="heroArtSvg" viewBox="0 0 520 420" class="w-full h-auto mt-2" role="img" aria-label="Line drawing of a dagger wrapped in botanical leaves under a sun ring">
+          <figure class="hero-plate">
+            <div class="plate-frame"><div class="plate-meta"><span>ARTCOHOLIC / FLASH STUDY</span><span>FIG. 01</span></div><svg id="heroArtSvg" viewBox="0 0 520 420" class="w-full h-auto mt-2" role="img" aria-label="Line drawing of a dagger wrapped in botanical leaves under a sun ring">
                 <g id="heroOrbitGroup" transform="translate(260 190)">
-                  <circle r="168" fill="none" stroke="#0F0E0D" stroke-opacity=".22" stroke-dasharray="2 7"/>
-                  <circle r="120" fill="none" stroke="#D5381F" stroke-opacity=".7" stroke-width="1"/>
-                  <g stroke="#0F0E0D" stroke-opacity=".35" stroke-width="1">
+                  <circle r="168" fill="none" stroke="#28221e" stroke-opacity=".22" stroke-dasharray="2 7"/>
+                  <circle r="120" fill="none" stroke="#9b4e43" stroke-opacity=".7" stroke-width="1"/>
+                  <g stroke="#28221e" stroke-opacity=".35" stroke-width="1">
                     <path d="M0 -168v-14M0 168v14M-168 0h-14M168 0h14M119 -119l10 -10M-119 119l-10 10M119 119l10 10M-119 -119l-10 -10"/>
                   </g>
                 </g>
-                <path class="ink" data-draw d="M260 28 L282 98 L276 262 L260 282 L244 262 L238 98 Z" fill="none" stroke="#0F0E0D" stroke-width="1.8" stroke-linejoin="round"/>
-                <path class="ink" data-draw d="M260 38 V270" fill="none" stroke="#0F0E0D" stroke-width="1"/>
-                <path class="ink" data-draw d="M196 282 Q260 258 324 282 Q260 296 196 282 Z" fill="none" stroke="#D5381F" stroke-width="1.8"/>
-                <path class="ink" data-draw d="M250 292 H270 V352 H250 Z M250 306 H270 M250 320 H270 M250 334 H270" fill="none" stroke="#0F0E0D" stroke-width="1.4"/>
-                <circle cx="260" cy="366" r="12" fill="none" stroke="#D5381F" stroke-width="1.8"/>
-                <path d="M260 388 C264 396 265 402 260 408 C255 402 256 396 260 388 Z" fill="#D5381F"/>
-                <path class="ink" data-draw d="M240 250 C190 236 136 196 112 130 C158 142 204 176 238 220" fill="none" stroke="#0F0E0D" stroke-width="1.4" stroke-linecap="round"/>
-                <path class="ink" data-draw d="M280 250 C330 236 384 196 408 130 C362 142 316 176 282 220" fill="none" stroke="#0F0E0D" stroke-width="1.4" stroke-linecap="round"/>
-                <path class="ink" data-draw d="M240 250 C214 214 176 188 150 156 M280 250 C306 214 344 188 370 156" fill="none" stroke="#D5381F" stroke-width="1" stroke-linecap="round"/>
-                <path class="ink" data-draw d="M222 160 Q260 128 298 160 Q260 192 222 160 Z" fill="none" stroke="#0F0E0D" stroke-width="1.3"/>
-                <circle cx="260" cy="160" r="11" fill="none" stroke="#D5381F" stroke-width="1.4"/><circle cx="260" cy="160" r="3" fill="#D5381F"/>
-                <g stroke="#0F0E0D" stroke-opacity=".5" stroke-width=".9"><path d="M14 18h12M20 12v12M494 18h12M500 12v12M14 402h12M20 396v12M494 402h12M500 396v12"/></g>
-              </svg>
-            </div>
-            <div class="absolute -bottom-9 -left-3 sm:-left-10 w-28 h-28 sm:w-36 sm:h-36 bg-ink text-bone rounded-full flex items-center justify-center" aria-hidden="true">
-              <svg viewBox="0 0 120 120" class="w-full h-full stamp-spin">
-                <defs><path id="circ" d="M60 60 m-44 0 a44 44 0 1 1 88 0 a44 44 0 1 1 -88 0"/></defs>
-                <text font-family="JetBrains Mono, monospace" font-size="9.4" letter-spacing="2.6" fill="#ECE5D4"><textPath href="#circ">INK · PIERCING · GALLERY · MAKATI · </textPath></text>
-              </svg>
-              <span class="absolute font-serif italic text-3xl text-flarelt">A</span>
-            </div>
-          </div>
+                <path class="ink" data-draw d="M260 28 L282 98 L276 262 L260 282 L244 262 L238 98 Z" fill="none" stroke="#28221e" stroke-width="1.8" stroke-linejoin="round"/>
+                <path class="ink" data-draw d="M260 38 V270" fill="none" stroke="#28221e" stroke-width="1"/>
+                <path class="ink" data-draw d="M196 282 Q260 258 324 282 Q260 296 196 282 Z" fill="none" stroke="#9b4e43" stroke-width="1.8"/>
+                <path class="ink" data-draw d="M250 292 H270 V352 H250 Z M250 306 H270 M250 320 H270 M250 334 H270" fill="none" stroke="#28221e" stroke-width="1.4"/>
+                <circle cx="260" cy="366" r="12" fill="none" stroke="#9b4e43" stroke-width="1.8"/>
+                <path d="M260 388 C264 396 265 402 260 408 C255 402 256 396 260 388 Z" fill="#9b4e43"/>
+                <path class="ink" data-draw d="M240 250 C190 236 136 196 112 130 C158 142 204 176 238 220" fill="none" stroke="#28221e" stroke-width="1.4" stroke-linecap="round"/>
+                <path class="ink" data-draw d="M280 250 C330 236 384 196 408 130 C362 142 316 176 282 220" fill="none" stroke="#28221e" stroke-width="1.4" stroke-linecap="round"/>
+                <path class="ink" data-draw d="M240 250 C214 214 176 188 150 156 M280 250 C306 214 344 188 370 156" fill="none" stroke="#9b4e43" stroke-width="1" stroke-linecap="round"/>
+                <path class="ink" data-draw d="M222 160 Q260 128 298 160 Q260 192 222 160 Z" fill="none" stroke="#28221e" stroke-width="1.3"/>
+                <circle cx="260" cy="160" r="11" fill="none" stroke="#9b4e43" stroke-width="1.4"/><circle cx="260" cy="160" r="3" fill="#9b4e43"/>
+                <g stroke="#28221e" stroke-opacity=".5" stroke-width=".9"><path d="M14 18h12M20 12v12M494 18h12M500 12v12M14 402h12M20 396v12M494 402h12M500 396v12"/></g>
+              </svg><div class="plate-meta plate-bottom"><span>DAGGER &amp; BLOOM</span><span>ORIGINAL LINE STUDY</span></div></div>
+            <figcaption><span>01 — An exploration in line &amp; form</span><span id="heroScrollPct" aria-hidden="true">Ink 100%</span></figcaption>
+          </figure>
         </div>
-      </div>
-
-      <!-- Marquee -->
-      <div class="bg-ink text-bone border-y border-ink overflow-hidden py-4" aria-hidden="true">
-        <div class="marquee font-display font-extrabold uppercase text-3xl sm:text-4xl tracking-[.04em]">
-          <span class="flex items-center gap-8 pr-8 shrink-0">Custom tattoo <i class="text-flarelt not-italic">✺</i> Fine line <i class="text-flarelt not-italic">✺</i> Realism <i class="text-flarelt not-italic">✺</i> Handpoke <i class="text-flarelt not-italic">✺</i> Titanium piercing <i class="text-flarelt not-italic">✺</i> Sariling Atin gallery <i class="text-flarelt not-italic">✺</i> Hospital-grade autoclave <i class="text-flarelt not-italic">✺</i></span>
-          <span class="flex items-center gap-8 pr-8 shrink-0">Custom tattoo <i class="text-flarelt not-italic">✺</i> Fine line <i class="text-flarelt not-italic">✺</i> Realism <i class="text-flarelt not-italic">✺</i> Handpoke <i class="text-flarelt not-italic">✺</i> Titanium piercing <i class="text-flarelt not-italic">✺</i> Sariling Atin gallery <i class="text-flarelt not-italic">✺</i> Hospital-grade autoclave <i class="text-flarelt not-italic">✺</i></span>
-        </div>
+        <div class="hero-bottom"><div><span>01 / Practice</span><strong>Tattoo · Piercing · Art</strong></div><div><span>02 / The atelier</span><strong>Tuesday–Sunday · 11–9</strong></div><div><span>03 / The approach</span><strong>Personal. Intentional. Yours.</strong></div><a href="#experience" aria-label="Discover the studio" class="down-arrow">↓</a></div>
       </div>
     </section>
-
     <!-- ARTISTS -->
     <section id="artists" class="bg-ink py-20 sm:py-28 border-b hl">
       <div class="max-w-[88rem] mx-auto px-4 sm:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-12 items-end">
           <div class="lg:col-span-8 reveal">
-            <p class="font-mono text-[11px] uppercase tracking-[.22em] text-flarelt mb-4">01 / The Roster</p>
-            <h2 class="font-display font-black uppercase text-[clamp(3rem,9vw,8rem)] leading-[.86]">Four hands.<br/><span class="font-serif italic font-normal normal-case text-flarelt">Four languages of ink.</span></h2>
+            <p class="font-mono text-[11px] uppercase tracking-[.22em] text-flarelt mb-4">01 / Resident artists</p>
+            <h2 class="font-display font-black uppercase text-[clamp(3rem,9vw,8rem)] leading-[.86]">The people <br/><span class="font-serif italic font-normal normal-case text-flarelt">behind the ink.</span></h2>
           </div>
           <div class="lg:col-span-4 space-y-3 reveal">
-            <span class="font-mono text-[10px] uppercase tracking-[.2em] text-mute">Portfolio view</span>
+            <span class="font-mono text-[10px] uppercase tracking-[.2em] text-mute">Portfolio view · sample metadata</span>
             <div id="skinStateToggle" class="inline-flex border hl w-full sm:w-auto" role="group" aria-label="Filter portfolio by healed or fresh">
               <button type="button" data-skin="all" aria-pressed="true" class="skin-btn chip flex-1 sm:flex-none !py-2 font-mono text-xs uppercase tracking-wider">All</button>
               <button type="button" data-skin="healed" aria-pressed="false" class="skin-btn chip flex-1 sm:flex-none !py-2 font-mono text-xs uppercase tracking-wider">Healed</button>
@@ -243,7 +1947,7 @@
       <div class="max-w-[88rem] mx-auto px-4 sm:px-8">
         <div class="reveal max-w-4xl">
           <p class="font-mono text-[11px] uppercase tracking-[.22em] text-flare mb-4">02 / The Space</p>
-          <h2 class="font-display font-black uppercase text-[clamp(3rem,9vw,8rem)] leading-[.86]">Built for long sessions<br/><span class="font-serif italic font-normal normal-case text-flare">and slow afternoons.</span></h2>
+          <h2 class="font-display font-black uppercase text-[clamp(3rem,9vw,8rem)] leading-[.86]">A space for <br/><span class="font-serif italic font-normal normal-case text-flare">art &amp; expression.</span></h2>
         </div>
 
         <div class="mt-16 sm:mt-24 space-y-14 sm:space-y-0">
@@ -262,7 +1966,7 @@
               <div class="aspect-[4/3] border border-ink/70 bg-bone2 overflow-hidden relative flex items-center justify-center">
                 <img src="images/space-studio.jpg" alt="Artcoholic Makati tattoo bay" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" />
                 <div class="hidden p-4 text-center font-mono text-[11px] uppercase tracking-wider text-mutedk">
-                  Placeholder Photo<br/><span class="text-flare">images/space-studio.jpg</span>
+                  <span class="space-glyph">✳</span><br/>Studio photograph<br/><span class="text-flare">Not supplied</span>
                 </div>
               </div>
             </div>
@@ -283,7 +1987,7 @@
               <div class="aspect-[4/3] border border-ink/70 bg-bone2 overflow-hidden relative flex items-center justify-center">
                 <img src="images/space-gallery.jpg" alt="Sariling Atin paintings and collectible sculptures" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" />
                 <div class="hidden p-4 text-center font-mono text-[11px] uppercase tracking-wider text-mutedk">
-                  Placeholder Photo<br/><span class="text-flare">images/space-gallery.jpg</span>
+                  <span class="space-glyph">◈</span><br/>Gallery photograph<br/><span class="text-flare">Not supplied</span>
                 </div>
               </div>
             </div>
@@ -304,7 +2008,7 @@
               <div class="aspect-[4/3] border border-ink/70 bg-bone2 overflow-hidden relative flex items-center justify-center">
                 <img src="images/space-piercing.jpg" alt="Artcoholic aseptic body piercing station" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" />
                 <div class="hidden p-4 text-center font-mono text-[11px] uppercase tracking-wider text-mutedk">
-                  Placeholder Photo<br/><span class="text-flare">images/space-piercing.jpg</span>
+                  <span class="space-glyph">⊹</span><br/>Piercing photograph<br/><span class="text-flare">Not supplied</span>
                 </div>
               </div>
             </div>
@@ -318,11 +2022,11 @@
       <div class="max-w-[88rem] mx-auto px-4 sm:px-8">
         <div class="reveal mb-12 max-w-4xl">
           <p class="font-mono text-[11px] uppercase tracking-[.22em] text-flarelt mb-4">03 / Direct Booking</p>
-          <h2 class="font-display font-black uppercase text-[clamp(3rem,9vw,8rem)] leading-[.86]">Lock your <span class="font-serif italic font-normal normal-case text-flarelt">slot.</span></h2>
-          <p class="text-mute mt-5 max-w-xl text-lg leading-snug">Four steps: pick your artist, share your design, choose a Manila-time slot, pay the deposit. The studio verifies your receipt and confirms.</p>
+          <h2 class="font-display font-black uppercase text-[clamp(3rem,9vw,8rem)] leading-[.86]">Make it <span class="font-serif italic font-normal normal-case text-flarelt">personal.</span></h2>
+          <p class="text-mute mt-5 max-w-xl text-lg leading-snug">Select your artist, tell us what you have in mind and choose a preferred date. Explore the four-step appointment experience in this local demo.</p>
         </div>
 
-        <div id="bookingStepper" class="grid grid-cols-4 border-y hl mb-10" aria-label="Booking progress">
+        <p class="demo-note">Website preview · Use fictional contact details and a sample receipt only. No real appointments or payments are processed.</p><div id="bookingStepper" class="grid grid-cols-4 border-y hl mb-10" aria-label="Booking progress">
           <button type="button" data-step-nav="1" class="step-pill text-left py-4 pr-2 border-t-2 border-bone"><span class="font-mono text-[10px] tracking-[.2em] block">01</span><span class="text-xs sm:text-sm font-medium block mt-1">Artist</span></button>
           <button type="button" data-step-nav="2" class="step-pill text-left py-4 pr-2 border-t-2 border-transparent text-mute"><span class="font-mono text-[10px] tracking-[.2em] block">02</span><span class="text-xs sm:text-sm font-medium block mt-1">Design</span></button>
           <button type="button" data-step-nav="3" class="step-pill text-left py-4 pr-2 border-t-2 border-transparent text-mute"><span class="font-mono text-[10px] tracking-[.2em] block">03</span><span class="text-xs sm:text-sm font-medium block mt-1">Date</span></button>
@@ -354,7 +2058,7 @@
                     <textarea id="designBriefInput" rows="4" maxlength="1200" placeholder="Concept, subject, black and grey vs fine line, cover-up details..." class="fld"></textarea>
                     <p class="font-mono text-[10px] text-mute mt-1"><span id="briefCount">0</span>/1200</p></div>
                   <div>
-                    <div class="flex justify-between items-baseline"><label for="pegFileInput" class="lbl">4. Reference photos (max 4)</label><span class="font-mono text-[10px] text-mute">Auto-compressed</span></div>
+                    <div class="flex justify-between items-baseline"><label for="pegFileInput" class="lbl">4. Reference images (max 4)</label><span class="font-mono text-[10px] text-mute">Auto-compressed</span></div>
                     <label for="pegFileInput" class="flex flex-col items-center justify-center p-8 border border-dashed border-bone/40 hover:border-flarelt cursor-pointer text-center transition-colors">
                       <span class="font-serif italic text-2xl">Drop in your pegs</span>
                       <span class="text-xs text-mute mt-1">Placement photos, inspiration, or the tattoo you want covered</span>
@@ -388,7 +2092,7 @@
                 <div data-step-panel="4" class="step-panel hidden space-y-9">
                   <div class="p-5 border border-bone/25 space-y-2">
                     <div class="flex flex-wrap items-center justify-between gap-2"><span class="lbl !mb-0">Deposit policy</span><span class="font-mono text-sm px-2.5 py-1 bg-bone text-ink">₱2,000</span></div>
-                    <p class="text-sm text-mute leading-relaxed">A ₱2,000 deposit locks your artist and slot and is deducted from your final session total. Deposits are non-refundable and allow one reschedule with at least 48 hours notice.</p>
+                    <p class="text-sm text-mute leading-relaxed">The supplied studio policy specifies a ₱2,000 deposit deducted from the final session total, non-refundable with one reschedule at least 48 hours in advance. This is a demo: do not transfer money or upload real receipts.</p>
                   </div>
                   <fieldset><legend class="lbl">1. Payment channel</legend>
                     <div id="paymentTabs" class="flex flex-wrap gap-2 mb-4"></div>
@@ -399,7 +2103,7 @@
                       <input id="depositRefInput" type="text" maxlength="60" placeholder="GCash ref / Wise transfer ID" class="fld font-mono" />
                       <p class="text-xs text-mute mt-2">Found on your transfer receipt.</p></div>
                     <div><div class="flex justify-between items-baseline"><label for="receiptFileInput" class="lbl">3. Receipt screenshot *</label><span class="font-mono text-[10px] text-mute">Auto-compressed</span></div>
-                      <label for="receiptFileInput" class="flex items-center justify-center p-4 border border-dashed border-bone/40 hover:border-flarelt cursor-pointer text-sm transition-colors">Upload deposit screenshot
+                      <label for="receiptFileInput" class="flex items-center justify-center p-4 border border-dashed border-bone/40 hover:border-flarelt cursor-pointer text-sm transition-colors">Upload a sample receipt
                         <input id="receiptFileInput" type="file" accept="image/*" class="sr-only" /></label>
                       <div id="receiptPreviewBox" class="mt-3"></div></div>
                   </div>
@@ -409,7 +2113,7 @@
                   <button id="prevStepBtn" type="button" class="hidden px-6 py-3.5 border hl hover:border-bone text-sm">Back</button>
                   <div class="flex-1"></div>
                   <button id="nextStepBtn" type="button" class="px-8 py-3.5 bg-bone text-ink hover:bg-flarelt text-sm font-medium tracking-wide transition-colors">Continue</button>
-                  <button id="submitBookingBtn" type="submit" class="hidden px-8 py-3.5 bg-flare hover:bg-flarelt text-bone text-sm font-medium tracking-wide transition-colors">Submit &amp; lock appointment</button>
+                  <button id="submitBookingBtn" type="submit" class="hidden px-8 py-3.5 bg-flare hover:bg-flarelt text-bone text-sm font-medium tracking-wide transition-colors">Save demo request</button>
                 </div>
               </form>
             </div>
@@ -417,8 +2121,8 @@
             <div id="bookingConfirmationCard" class="hidden border border-sage p-6 sm:p-10 space-y-6" tabindex="-1">
               <div class="flex flex-wrap items-start justify-between gap-4 pb-6 border-b hl">
                 <div>
-                  <span class="font-mono text-xs uppercase tracking-[.2em] text-sage">● Deposit submitted · pending verification</span>
-                  <h3 class="font-serif text-4xl sm:text-5xl mt-3">Your slot request is logged.</h3>
+                  <span class="font-mono text-xs uppercase tracking-[.2em] text-sage">● Demo request · pending review</span>
+                  <h3 class="font-serif text-4xl sm:text-5xl mt-3">Your demo request is saved.</h3>
                 </div>
                 <div class="px-4 py-2.5 bg-bone text-ink text-right"><span class="block font-mono text-[10px] uppercase tracking-widest text-mutedk">Reference</span><span id="confirmBookingId" class="font-mono text-lg font-medium"></span></div>
               </div>
@@ -433,14 +2137,14 @@
           <aside class="lg:col-span-4" aria-label="Booking summary">
             <div class="ticket lg:sticky lg:top-24">
               <div class="p-6 pb-8">
-                <div class="flex justify-between font-mono text-[10px] uppercase tracking-[.2em] text-mutedk"><span>Admit one chair</span><span>№ <span id="ticketNo">----</span></span></div>
+                <div class="flex justify-between font-mono text-[10px] uppercase tracking-[.2em] text-mutedk"><span>Your appointment</span><span>№ <span id="ticketNo">----</span></span></div>
                 <p class="font-display font-black uppercase text-4xl mt-3 leading-none">Artcoholic</p>
-                <p class="font-serif italic text-flare text-xl">Session pass</p>
+                <p class="font-serif italic text-flare text-xl">Session details</p>
               </div>
               <div class="perf"></div>
               <dl id="ticketBody" class="p-6 space-y-3 text-sm"></dl>
               <div class="perf"></div>
-              <div class="p-6 flex justify-between items-baseline"><span class="font-mono text-[10px] uppercase tracking-[.2em] text-mutedk">Deposit due</span><span class="font-display font-black text-3xl">₱2,000</span></div>
+              <div class="p-6 flex justify-between items-baseline"><span class="font-mono text-[10px] uppercase tracking-[.2em] text-mutedk">Indicative deposit</span><span class="font-display font-black text-3xl">₱2,000</span></div>
             </div>
           </aside>
         </div>
@@ -449,9 +2153,9 @@
 
     <footer class="bg-ink overflow-hidden">
       <div class="max-w-[88rem] mx-auto px-4 sm:px-8 pt-14">
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b hl text-sm text-mute">
+        <div class="footer-hero"><div class="mini-label"><span></span> Makati, Philippines</div><h2>Let’s make<br/><em>something yours.</em></h2><a href="mailto:artcoholic.artstudio@gmail.com" class="footer-contact">Get in touch ↗</a></div><div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b hl text-sm text-mute">
           <div class="md:col-span-5 max-w-sm leading-relaxed">Artcoholic Tattoo Studio. Unit 205, Entrance B, Bormaheco Condominium, Zapote St cor. Metropolitan Ave, Brgy. Sta. Cruz, Makati City.</div>
-          <div class="md:col-span-4 space-y-1"><p class="font-mono text-[11px] uppercase tracking-[.2em] text-flarelt mb-2">Hours &amp; Contact</p><p class="text-bone">Tuesday to Sunday · 11 AM to 9 PM PHT</p><p>+63 915 179 2900</p><p>artcoholic.artstudio@gmail.com</p></div>
+          <div class="md:col-span-4 space-y-1"><p class="font-mono text-[11px] uppercase tracking-[.2em] text-flarelt mb-2">Hours &amp; Contact</p><p class="text-bone">Tuesday to Sunday · 11 AM to 9 PM PHT</p><p><a href="tel:+639151792900">+63 915 179 2900</a></p><p><a href="mailto:artcoholic.artstudio@gmail.com">artcoholic.artstudio@gmail.com</a></p></div>
           <div class="md:col-span-3 space-y-1"><p class="font-mono text-[11px] uppercase tracking-[.2em] text-flarelt mb-2">Go to</p><a class="block link-u w-fit" href="#artists">Artists</a><a class="block link-u w-fit" href="#experience">The Space</a><a class="block link-u w-fit" href="#book">Book</a></div>
         </div>
         <p class="py-6 text-xs text-mute max-w-3xl leading-relaxed">© 2026 Artcoholic Tattoo Studio. Design preview: bookings, blocked dates and the admin passcode live in this browser only (localStorage) and are not secure. Payment accounts shown are samples. A production build needs a real backend for auth, storage and receipt verification.</p>
@@ -551,7 +2255,7 @@
 
     const TZ = 'Asia/Manila';
     const CONFIG = {
-      closedDays: [],
+      closedDays: [1],
       maxFileBytes: 8 * 1024 * 1024,
       maxPegs: 4,
       adminPass: 'ARTCOHOLIC2026',
@@ -635,7 +2339,8 @@
 
     function manilaDate(offsetDays) {
       const t = Date.now() + (offsetDays || 0) * 864e5;
-      return new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(t);
+      const parts = new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(t);
+      const val = k => parts.find(p => p.type === k).value; return `${val('year')}-${val('month')}-${val('day')}`;
     }
     function weekday(dateStr) {
       const [y, m, d] = dateStr.split('-').map(Number);
@@ -811,7 +2516,7 @@
       const grid = $('artistsGrid');
       const list = ARTISTS.filter(a => activeStyle === 'All' || a.tags.includes(activeStyle));
       if (!list.length) { grid.innerHTML = `<p class="py-12 text-mute">No resident artists match this style.</p>`; return; }
-      if (!list.some(a => a.id === openArtistId)) openArtistId = list[0].id;
+      if (openArtistId && !list.some(a => a.id === openArtistId)) openArtistId = list[0].id;
       grid.innerHTML = list.map((a) => {
         const idx = ARTISTS.indexOf(a); const open = a.id === openArtistId;
         const works = a.works.filter(w => activeSkin === 'all' || w.state === activeSkin);
@@ -830,9 +2535,9 @@
               <div class="lg:col-span-3">
                 <div class="aspect-[4/5] border hl overflow-hidden bg-ink2">
                   <img src="${esc(a.portrait)}" alt="${esc(a.name)}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" />
-                  <div class="hidden w-full h-full">${portraitSvg(idx)}</div>
+                  <div class="hidden w-full h-full placeholder-art">${portraitSvg(idx)}<span>Portrait not supplied</span></div>
                 </div>
-                <p class="font-mono text-[9px] uppercase tracking-wider text-mute mt-2">${esc(a.portrait)}</p>
+                <p class="font-mono text-[9px] uppercase tracking-wider text-mute mt-2">Artist profile / 0${idx+1}</p>
               </div>
               <div class="lg:col-span-4 space-y-4">
                 <p class="font-mono text-[11px] uppercase tracking-[.2em] text-flarelt">${esc(a.role)}</p>
@@ -842,11 +2547,11 @@
                 <button type="button" data-book-artist="${esc(a.name)}" class="book-artist inline-flex items-center gap-2 mt-2 px-5 py-3 bg-bone text-ink hover:bg-flarelt text-sm font-medium transition-colors">Book with ${esc(a.short)} →</button>
               </div>
               <div class="lg:col-span-5">
-                <p class="font-mono text-[10px] uppercase tracking-[.2em] text-mute mb-3">Selected work (${works.length})</p>
+                <p class="font-mono text-[10px] uppercase tracking-[.2em] text-mute mb-3">Portfolio entries (${works.length})</p>
                 ${works.length ? `<div class="grid grid-cols-3 gap-2.5">${works.map(w => `
                   <button type="button" class="work-thumb relative aspect-square overflow-hidden border hl hover:border-flarelt transition-colors text-left bg-ink2" aria-label="Inspect ${esc(w.title)}, ${esc(w.badge)}" data-artist="${esc(a.name)}" data-title="${esc(w.title)}" data-badge="${esc(w.badge)}" data-img="${esc(w.img)}" data-seed="${w.seed}">
                     <img src="${esc(w.img)}" alt="${esc(w.title)}" class="w-full h-full object-cover" onerror="this.style.display='none';this.nextElementSibling.classList.remove('hidden');" />
-                    <div class="hidden w-full h-full">${createWorkPlateSvg(w.seed)}</div>
+                    <div class="hidden w-full h-full placeholder-art">${createWorkPlateSvg(w.seed)}<span>Illustration only</span></div>
                     <span class="absolute top-1.5 left-1.5 px-1.5 py-0.5 font-mono text-[9px] uppercase tracking-wider ${w.state === 'healed' ? 'bg-ink text-bone' : 'bg-flare text-bone'}">${esc(w.badge)}</span>
                   </button>`).join('')}</div>` : `<p class="text-sm text-mute border hl p-6">No ${esc(activeSkin)} pieces to show for ${esc(a.short)} yet.</p>`}
               </div>
@@ -863,7 +2568,7 @@
         meta: `${b.dataset.artist} · ${b.dataset.badge}`,
         title: b.dataset.title,
         imageSrc: b.dataset.img,
-        svgHtml: createWorkPlateSvg(Number(b.dataset.seed))
+        svgHtml: createWorkPlateSvg(Number(b.dataset.seed)) + '<p class="text-xs text-center text-mute">Illustrative placeholder · not an actual tattoo photograph</p>'
       }, b)));
       grid.querySelectorAll('.book-artist').forEach(b => b.addEventListener('click', () => {
         draft.artist = b.dataset.bookArtist; if (draft.service === 'Body Piercing' && draft.artist !== 'Dudayism') draft.service = 'Custom Tattoo';
@@ -884,7 +2589,7 @@
     function renderArtistSelector() {
       renderChoices('artistSelectGrid', ARTISTS.map(a => ({ v: a.name, d: a.tags.join(', ') })).concat([{ v: 'Studio Match', d: 'We match your peg to the best artist' }]), draft.artist, (v) => { draft.artist = v; if (v !== 'Dudayism' && v !== 'Studio Match' && draft.service === 'Body Piercing') { draft.service = 'Custom Tattoo'; } renderAll(); });
     }
-    function renderServices() { renderChoices('serviceGrid', SERVICES, draft.service, (v) => { draft.service = v; if (v === 'Body Piercing') { draft.placement = 'Piercing'; if (draft.artist !== 'Dudayism' && draft.artist !== 'Studio Match') draft.artist = 'Dudayism'; } renderAll(); }); }
+    function renderServices() { renderChoices('serviceGrid', SERVICES, draft.service, (v) => { draft.service = v; if (v !== 'Body Piercing' && draft.placement === 'Piercing') draft.placement = 'Forearm'; if (v === 'Body Piercing') { draft.placement = 'Piercing'; if (draft.artist !== 'Dudayism' && draft.artist !== 'Studio Match') draft.artist = 'Dudayism'; } renderAll(); }); }
     function renderPlacements() { renderChoices('placementGrid', PLACEMENTS, draft.placement, (v) => { draft.placement = v; renderPlacements(); renderTicket(); }, { mono: true }); }
     function renderLocations() {
       renderChoices('locGrid', LOCATIONS, draft.clientLocation, (v) => { draft.clientLocation = v; renderLocations(); renderTicket(); });
@@ -913,7 +2618,7 @@
       $('paymentTabs').innerHTML = PAYMENT_CHANNELS.map(c => `<button type="button" role="tab" data-pay="${c.id}" aria-pressed="${c.id === draft.paymentChannel}" class="chip !py-2 font-mono text-xs">${esc(c.label)}</button>`).join('');
       $('paymentTabs').querySelectorAll('button').forEach(b => b.addEventListener('click', () => { draft.paymentChannel = b.dataset.pay; renderPayments(); renderTicket(); }));
       const cur = PAYMENT_CHANNELS.find(c => c.id === draft.paymentChannel);
-      $('paymentDetailsCard').innerHTML = `<div class="space-y-1"><p class="font-mono text-[10px] uppercase tracking-widest text-flarelt">${esc(cur.label)} · sample account, replace before launch</p><p class="text-sm font-medium">${esc(cur.accountName)}</p><p class="font-mono text-lg tracking-wide">${esc(cur.accountValue)}</p><p class="text-xs text-mute pt-1">${esc(cur.note)}</p></div><button type="button" id="copyPay" class="shrink-0 px-4 py-2.5 border border-flarelt text-flarelt hover:bg-flare hover:text-bone text-xs font-mono uppercase tracking-wider transition-colors">Copy details</button>`;
+      $('paymentDetailsCard').innerHTML = `<div class="space-y-1"><p class="font-mono text-[10px] uppercase tracking-widest text-flarelt">${esc(cur.label)} · sample account, replace before launch</p><p class="text-sm font-medium">${esc(cur.accountName)}</p><p class="font-mono text-lg tracking-wide">${esc(cur.accountValue)}</p><p class="text-xs text-mute pt-1">${esc(cur.note)}</p></div><button type="button" id="copyPay" class="shrink-0 px-4 py-2.5 border border-flarelt text-flarelt hover:bg-flare hover:text-bone text-xs font-mono uppercase tracking-wider transition-colors">Copy sample</button>`;
       $('copyPay').addEventListener('click', () => copyText(cur.accountValue, cur.label));
     }
 
@@ -1041,7 +2746,7 @@
       $('confirmDetailsGrid').innerHTML = [['Client', nb.clientName, nb.clientLocation], ['Artist', nb.artist, `${nb.service} · ${nb.placement}`], ['Slot & deposit', `${prettyDate(nb.date)} · ${nb.timeSlot}`, `${nb.paymentChannel} · Ref ${nb.depositRef}`]]
         .map(([k, a, b]) => `<div class="p-4 border hl"><span class="font-mono text-[10px] uppercase tracking-widest text-mute block">${k}</span><p class="font-medium mt-1">${esc(a)}</p><p class="text-xs text-mute mt-0.5">${esc(b)}</p></div>`).join('');
       $('bookingFormContainer').classList.add('hidden'); $('bookingConfirmationCard').classList.remove('hidden'); $('bookingConfirmationCard').focus();
-      toast(`Booking ${nb.id} submitted.`, 'sage');
+      toast(`Demo request ${nb.id} saved locally.`, 'sage');
     });
     function showFormMode() { $('bookingConfirmationCard').classList.add('hidden'); $('bookingFormContainer').classList.remove('hidden'); }
     $('bookAnotherBtn').addEventListener('click', () => {
@@ -1053,7 +2758,7 @@
     function toggleAdmin(force) {
       isAdminView = typeof force === 'boolean' ? force : !isAdminView;
       $('publicSiteView').classList.toggle('hidden', isAdminView); $('adminDashboardView').classList.toggle('hidden', !isAdminView);
-      $('publicNavLinks').classList.toggle('hidden', isAdminView); $('adminToggleText').textContent = isAdminView ? 'Public site' : 'Studio Admin';
+      document.body.classList.toggle('admin-view', isAdminView); $('publicNavLinks').classList.toggle('hidden', isAdminView); $('adminToggleText').textContent = isAdminView ? 'Public site' : 'Studio Admin';
       window.scrollTo(0, 0); if (isAdminView) renderAdmin(); else onScroll();
     }
     $('adminToggleBtn').addEventListener('click', () => toggleAdmin());
@@ -1142,6 +2847,7 @@
       $('drawerContent').querySelectorAll('[data-zoom-peg]').forEach(btn => btn.addEventListener('click', () => { const p = b.pegs[Number(btn.dataset.zoomPeg)]; openLightbox({ meta: `${b.id} · reference`, title: p.name, imageSrc: safeImg(p.dataUrl), svgHtml: p.svg }, btn); }));
       const zr = $('zoomReceiptBtn'); if (zr) zr.addEventListener('click', () => openLightbox({ meta: `${b.id} · ${b.paymentChannel} receipt`, title: `Ref: ${b.depositRef}`, imageSrc: safeImg(b.receipt.dataUrl), svgHtml: b.receipt.svg }, zr));
       $('actConfirm').addEventListener('click', () => {
+        if (dateIssue(b.artist, b.date)) { toast('The requested date is unavailable; reschedule first.', 'flare'); return; }
         if (bookings.some(o => o.id !== b.id && o.status === 'Confirmed' && o.date === b.date && o.timeSlot === b.timeSlot && o.artist === b.artist)) { toast('Another confirmed booking holds that artist and slot.', 'flare'); return; }
         b.status = 'Confirmed'; persist(`${b.id} confirmed.`, 'sage');
       });
@@ -1149,7 +2855,7 @@
       $('actResched').addEventListener('click', () => $('reschedBox').classList.toggle('hidden'));
       $('saveResched').addEventListener('click', () => {
         const d = $('reschedDate').value, s = $('reschedSlot').value, err = $('reschedErr');
-        const issue = dateIssue(b.artist, d) || (slotTaken(b.artist, d, s, b.id) ? 'That artist and slot is already booked.' : null);
+        const issue = (!d ? 'Choose a new date.' : dateIssue(b.artist, d)) || (slotTaken(b.artist, d, s, b.id) ? 'That artist and slot is already booked.' : null);
         if (issue) { err.textContent = issue; err.classList.remove('hidden'); return; }
         b.date = d; b.timeSlot = s; b.status = 'Rescheduled'; persist(`${b.id} moved to ${d}, ${s}.`);
       });
